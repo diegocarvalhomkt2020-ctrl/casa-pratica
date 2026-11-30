@@ -84,16 +84,16 @@
         {
           "id": "AMZ-HOME-05",
           "nivel": 2,
-          "nome": "Luminária LED de Mesa, 64cm, Luz Dupla, Proteção Ocular",
-          "imagem": "/images/produtos/luminaria-led-mesa-64cm-luz-dupla-protecao-ocular.png",
-          "selo": "Mais barata",
+          "nome": "AWESHINE Luminária de Mesa LED Articulada com Braçadeira, 98 LEDs",
+          "imagem": "/images/produtos/aweshine-luminaria-led-articulada-bracadeira.png",
+          "selo": "Braço articulado",
           "pros": [
-            "Braço de 64cm, boa área de cobertura pra mesa grande",
-            "10 níveis de brilho e temperatura de cor ajustável (3000K-6000K)"
+            "Braço de metal articulado, com extensão de até 74 cm segundo o anúncio",
+            "Luz ajustável de 3000K a 6000K e brilho de 10% a 100%"
           ],
-          "contra": "Prende na mesa por grampo, então o tampo precisa permitir a fixação. O anúncio fala em USB e também em 12 V e 2 A: confira qual fonte vem na caixa.",
-          "paraQuem": "Pra quem quer gastar menos numa luminária com boa área de cobertura",
-          "linkAmazon": "https://www.amazon.com.br/dp/B0FH1R3HD7?tag=dicasinteli05-20"
+          "contra": "São só 5 W: pense nela para a área perto de você, não para clarear a mesa inteira. Funciona por USB, o anúncio não cita adaptador de tomada, e a braçadeira precisa de um tampo compatível.",
+          "paraQuem": "Pra quem quer luz direcionada para ler e trabalhar sem ocupar a mesa com base",
+          "linkAmazon": "https://www.amazon.com.br/dp/B0GXZ7GF91?tag=dicasinteli05-20"
         },
         {
           "id": "AMZ-HOME-06",
@@ -106,7 +106,7 @@
             "5 cores de luz e dimerização, útil pra quem faz videochamada",
             "Prende na mesa com garra, libera espaço de bancada"
           ],
-          "contra": "Custa bem mais que a outra opção desta lista: veja se os recursos extras fazem diferença pra você.",
+          "contra": "Prende na mesa por garra, então o tampo precisa permitir a fixação. Controle remoto e timer só valem se você for usar.",
           "paraQuem": "Pra quem quer mais recursos (controle remoto, timer, cores) e não se importa em pagar mais",
           "linkAmazon": "https://www.amazon.com.br/dp/B0GTY96GYX?tag=dicasinteli05-20"
         }
