@@ -18,7 +18,7 @@ const breadcrumbSchema = {
 const faq = [
   {
     pergunta: "Nicho adesivo aguenta o peso de shampoo e condicionador cheios?",
-    resposta: "Aguenta, mas só se a parede for limpa e desengordurada antes de colar. É a reclamação mais comum nas avaliações reais dos produtos adesivos: quem pula esse passo tem mais chance de descolar em poucas semanas. Se você tem muito produto pesado, os modelos com parafuso ou porcelanato seguram melhor.",
+    resposta: "Aguenta, mas só se a parede for limpa e desengordurada antes de colar. Quem pula esse passo tem mais chance de ver o nicho descolar em poucas semanas. Se você tem muito produto pesado, os modelos com parafuso ou porcelanato seguram melhor.",
   },
   {
     pergunta: "Vale mais a pena colar ou furar a parede?",
@@ -26,7 +26,7 @@ const faq = [
   },
   {
     pergunta: "Nicho de porcelanato vale o preço mais alto?",
-    resposta: "Só se o visual de nicho embutido (permanente, mais sofisticado) for importante pra você. Em termos de nota, o porcelanato não é muito melhor avaliado que as opções adesivas mais baratas. A diferença de preço é sobre acabamento e durabilidade, não sobre resolver melhor a bagunça.",
+    resposta: "Só se o visual de nicho embutido (permanente, mais sofisticado) for importante pra você. A diferença é sobre acabamento e durabilidade, não sobre resolver melhor a bagunça.",
   },
 ];
 
@@ -42,12 +42,12 @@ const faqSchema = {
 ---
 <Layout
   title="Organização de banheiro: nicho e prateleira"
-  description="Nichos e prateleiras pra box de banheiro pesquisados na Amazon, com preço, nota e o ponto fraco de cada um: adesivo, parafuso ou porcelanato, sem furar a parede."
+  description="Nichos e prateleiras pra box de banheiro pesquisados na Amazon, com o ponto fraco de cada um: adesivo, parafuso ou porcelanato, sem furar a parede."
   image="/images/produtos/nicho-adesivo-preto-shampoo-box.png"
 >
   <p><a href="/">← Início</a></p>
   <h1>Organização de banheiro: nicho e prateleira pro box</h1>
-  <p class="atualizado">Todos os produtos abaixo foram pesquisados na Amazon com preço, nota e avaliações reais. Fotos ainda em produção.</p>
+  <p class="atualizado">Todos os produtos abaixo foram pesquisados na Amazon. Preço e disponibilidade você confere no anúncio. Fotos ainda em produção.</p>
 
   <p>
     Shampoo, sabonete e condicionador soltos no chão do box é o tipo de
@@ -59,9 +59,9 @@ const faqSchema = {
   <section class="como-escolhemos">
     <h2>Como escolhemos</h2>
     <p>
-      Nenhum produto entra nessa lista sem um ponto fraco, pesquisado
-      direto nas avaliações de quem comprou, nunca inventado. Preço sempre
-      em faixa, nunca fixo.
+      Nenhum produto entra nessa lista sem um ponto fraco declarado, nunca
+      inventado. Não mostramos preço aqui: ele muda toda hora, e o valor
+      certo é o do anúncio.
     </p>
   </section>
 
@@ -72,7 +72,6 @@ const faqSchema = {
         <thead>
           <tr>
             <th scope="col">Produto</th>
-            <th scope="col">Preço</th>
             <th scope="col">Selo</th>
             <th scope="col"><span class="sr-only">Ação</span></th>
           </tr>
@@ -81,7 +80,6 @@ const faqSchema = {
           {produtos.map((produto) => (
             <tr>
               <td data-label="Produto">{produto.nome}</td>
-              <td data-label="Preço">{produto.precoMin === produto.precoMax ? `R$ ${produto.precoMin}` : `R$ ${produto.precoMin} a R$ ${produto.precoMax}`}</td>
               <td data-label="Selo">{produto.selo || "—"}</td>
               <td data-label="">
                 <a class="botao-tabela" href={produto.linkAmazon} rel="sponsored nofollow">Ver preço</a>
@@ -96,12 +94,12 @@ const faqSchema = {
   <section class="honestidade">
     <h2>Onde vale gastar mais, onde não faz diferença</h2>
     <p>
-      A diferença de preço entre o mais barato (~R$28) e o nicho de
-      porcelanato (~R$140) não é sobre resolver melhor a bagunça. Os dois
-      têm nota parecida. É sobre acabamento e durabilidade: se você quer
-      algo visualmente embutido e permanente, o porcelanato compensa. Se
-      você só quer parar de ver shampoo no chão do box, a opção mais barata
-      já resolve, desde que prepare bem a parede antes de colar.
+      A diferença entre o nicho adesivo mais simples e o de porcelanato não
+      é sobre resolver melhor a bagunça. É sobre acabamento e durabilidade:
+      se você quer algo visualmente embutido e permanente, o porcelanato
+      compensa. Se você só quer parar de ver shampoo no chão do box, a opção
+      mais simples já resolve, desde que prepare bem a parede antes de
+      colar.
     </p>
   </section>
 
@@ -163,9 +161,8 @@ const faqSchema = {
     }
     th { color: var(--cor-texto-suave); font-weight: 600; font-size: 0.75rem; text-transform: uppercase; }
     th:nth-child(1), td:nth-child(1) { width: 40%; }
-    th:nth-child(2), td:nth-child(2) { width: 22%; }
-    th:nth-child(3), td:nth-child(3) { width: 20%; }
-    th:nth-child(4), td:nth-child(4) { width: 18%; }
+    th:nth-child(2), td:nth-child(2) { width: 30%; }
+    th:nth-child(3), td:nth-child(3) { width: 30%; }
     .botao-tabela {
       display: inline-block;
       background: var(--cor-acento);
@@ -212,7 +209,6 @@ const faqSchema = {
         white-space: normal;
         width: auto !important;
       }
-      td[data-label="Preço"] { white-space: nowrap; }
       td[data-label]:not([data-label=""])::before {
         content: attr(data-label);
         display: block;

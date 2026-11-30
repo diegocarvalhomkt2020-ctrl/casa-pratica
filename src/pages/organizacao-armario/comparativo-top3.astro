@@ -3,7 +3,7 @@ import Layout from '../../layouts/Layout.astro';
 import dados from '../../data/produtos-armario.json';
 
 const produtos = dados.zonas.flatMap((zona) => zona.produtos);
-const top3 = [...produtos].sort((a, b) => b.avaliacoes - a.avaliacoes).slice(0, 3);
+const top3 = [...produtos].filter((p) => p.top3).sort((a, b) => a.top3 - b.top3);
 
 const breadcrumbSchema = {
   "@context": "https://schema.org",
@@ -17,15 +17,15 @@ const breadcrumbSchema = {
 ---
 <Layout
   title="Comparativo Top 3 de organização de armário"
-  description="Os 3 produtos mais avaliados pra organização de armário, lado a lado, com preço, nota e o ponto fraco de cada um."
+  description="Três produtos pra organização de armário lado a lado, com o ponto forte e o ponto fraco de cada um."
 >
   <p><a href="/organizacao-armario/">← Organização de armário</a></p>
   <h1>Comparativo Top 3: organização de armário</h1>
   <p class="atualizado">Atualizado em setembro de 2026</p>
 
   <p>
-    Os 3 produtos mais avaliados da lista, lado a lado: preço, nota,
-    principal ponto forte e o ponto fraco que mais pesa na decisão.
+    Três produtos da lista lado a lado: principal ponto forte e o ponto
+    fraco que mais pesa na decisão.
   </p>
 
   <div class="tabela-wrap">
@@ -40,14 +40,6 @@ const breadcrumbSchema = {
         <tr>
           <th scope="row">Produto</th>
           {top3.map((p) => <td data-label="Produto"><strong>{p.nome}</strong></td>)}
-        </tr>
-        <tr>
-          <th scope="row">Preço</th>
-          {top3.map((p) => <td data-label="Preço">{p.precoMin === p.precoMax ? `R$ ${p.precoMin}` : `R$ ${p.precoMin} a R$ ${p.precoMax}`}</td>)}
-        </tr>
-        <tr>
-          <th scope="row">Nota</th>
-          {top3.map((p) => <td data-label="Nota">★ {p.nota} ({p.avaliacoes} avaliações)</td>)}
         </tr>
         <tr>
           <th scope="row">Maior ponto forte</th>
@@ -74,14 +66,13 @@ const breadcrumbSchema = {
   <section class="raciocinio">
     <h2>Qual dos 3 vence pra qual perfil</h2>
     <p>
-      Os cabides de veludo da SONGMICS são disparados os mais avaliados,
-      mas cada clipe aguenta só 2,5kg e o fabricante não recomenda uso em
-      secadora, cuidado com peça pesada empilhada. A sapateira de 9 níveis
-      é a segunda mais avaliada e a de maior capacidade (até 50 pares),
-      mas é grande, meça o espaço antes de comprar. Já os cabides de
-      madeira são a opção mais elegante das três, só que vêm em kit de
-      apenas 10 unidades, pra guarda-roupa cheio o mais provável é precisar
-      de mais de um kit.
+      Os cabides de veludo da SONGMICS vêm em kit de 30, mas cada clipe
+      aguenta só 2,5kg e o fabricante não recomenda uso em secadora, cuidado
+      com peça pesada empilhada. A sapateira de 9 níveis é a de maior
+      capacidade (até 50 pares), mas é grande, meça o espaço antes de
+      comprar. Já os cabides de madeira são a opção mais elegante das três,
+      só que vêm em kit de apenas 10 unidades, pra guarda-roupa cheio o mais
+      provável é precisar de mais de um kit.
     </p>
   </section>
 

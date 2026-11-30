@@ -7,22 +7,22 @@ const produtos = dados.zonas.flatMap((zona) => zona.produtos);
 
 const faixas = [
   {
-    id: 'ate-50',
-    titulo: 'Até R$ 50',
+    id: 'entrada',
+    titulo: 'Para gastar menos',
     texto: 'A faixa mais barata: colmeia pra gaveta e mancebo pra casaco e bolsa.',
-    produtos: produtos.filter((p) => p.precoMin < 50),
+    produtos: produtos.filter((p) => p.nivel === 1),
   },
   {
-    id: '50-a-200',
-    titulo: 'De R$ 50 a R$ 200',
+    id: 'meio',
+    titulo: 'Meio-termo',
     texto: 'Faixa intermediária: o kit de colmeias e a mesa de cabeceira mais barata.',
-    produtos: produtos.filter((p) => p.precoMin >= 50 && p.precoMin < 200),
+    produtos: produtos.filter((p) => p.nivel === 2),
   },
   {
-    id: 'acima-200',
-    titulo: 'Acima de R$ 200',
+    id: 'maior',
+    titulo: 'Para investir mais',
     texto: 'O investimento mais alto da lista: cabideiro de trilho duplo e a mesa de cabeceira mais firme.',
-    produtos: produtos.filter((p) => p.precoMin >= 200),
+    produtos: produtos.filter((p) => p.nivel === 3),
   },
 ];
 
@@ -38,31 +38,29 @@ const breadcrumbSchema = {
 ---
 <Layout
   title="Organização de quarto por orçamento"
-  description="Colmeia, mesa de cabeceira e cabideiro separados por faixa de preço, do mais barato ao mais completo, pra decidir por onde começar."
+  description="Colmeia, mesa de cabeceira e cabideiro separados por quanto você quer gastar, do mais simples ao mais completo, pra decidir por onde começar."
 >
   <p><a href="/organizacao-quarto/">← Organização de quarto</a></p>
   <h1>Organização de quarto por orçamento</h1>
   <p class="atualizado">Atualizado em setembro de 2026</p>
 
   <p>
-    Os mesmos produtos do guia principal, separados por faixa de preço,
-    pra você decidir por onde começar de acordo com o que tem disponível
-    pra gastar agora.
+    Os mesmos produtos do guia principal, separados por quanto você quer
+    gastar, pra decidir por onde começar. A divisão vem da nossa pesquisa:
+    confira o valor atual no anúncio.
   </p>
 
   <section class="raciocinio">
     <h2>O que muda de verdade entre as faixas</h2>
     <p>
-      Até R$50 os dois produtos resolvem coisas diferentes: a colmeia
-      Ordene organiza a gaveta de roupa íntima (R$26, com divisórias
-      que podem amassar) e o mancebo Kontuz dá lugar pra casaco e bolsa
-      (R$47 a R$55, a menor nota da lista, com queixas de montagem). Na
-      faixa de R$50 a R$200, o kit Organizaplus (R$79 a R$83) cobre a
-      gaveta toda com 12 peças, e a mesa Artely (R$116 a R$141) resolve
-      a cabeceira, mas aguenta só 4 kg. Acima de R$200 estão o cabideiro
-      SONGMICS (R$288 a R$360), o único com trilho duplo, que suporta 90
-      kg, e a mesa Leomonio (R$330), que sustenta 13,6 kg mas custa mais
-      que o dobro da Artely.
+      No grupo pra gastar menos, os dois produtos resolvem coisas
+      diferentes: a colmeia Ordene organiza a gaveta de roupa íntima (com
+      divisórias que podem amassar) e o mancebo Kontuz dá lugar pra casaco e
+      bolsa (com montagem que pede atenção). No meio-termo, o kit
+      Organizaplus cobre a gaveta toda com 12 peças, e a mesa Artely resolve
+      a cabeceira, mas aguenta só 4 kg. No grupo pra investir mais estão o
+      cabideiro SONGMICS, o único com trilho duplo, que suporta 90 kg, e a
+      mesa Leomonio, que sustenta 13,6 kg.
     </p>
   </section>
 

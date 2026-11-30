@@ -25,7 +25,7 @@ const faq = [
   },
   {
     pergunta: "Preciso comprar tudo de uma vez?",
-    resposta: "Não. Dá pra fazer zona por zona, comprando só o que aquela zona específica precisa, não precisa das 6 de uma vez. Se o orçamento for curto, a lista \"por orçamento\" separa os mesmos produtos por faixa de preço, do mais barato pro mais caro.",
+    resposta: "Não. Dá pra fazer zona por zona, comprando só o que aquela zona específica precisa, não precisa das 6 de uma vez. Se o orçamento for curto, a lista \"por orçamento\" separa os mesmos produtos por quanto você quer gastar.",
   },
   {
     pergunta: "Pote de plástico ou de vidro, qual vale mais a pena?",
@@ -48,15 +48,15 @@ const faqSchema = {
 ---
 <Layout
   title="Organização de cozinha, zona por zona"
-  description="Organize a cozinha por zona (despensa, geladeira, bancada e mais), com tempo e faixa de preço estimados pra cada uma."
+  description="Organize a cozinha por zona (despensa, geladeira, bancada e mais), com tempo estimado pra cada uma."
 >
   <p><a href="/">← Início</a></p>
   <h1>Organização de cozinha, zona por zona</h1>
   <p class="atualizado">Atualizado em agosto de 2026</p>
 
   <p class="atualizado">
-    Todos os produtos abaixo foram pesquisados na Amazon, com preço, nota,
-    avaliações e foto reais.
+    Todos os produtos abaixo foram pesquisados na Amazon, com foto real.
+    Preço e disponibilidade você confere no anúncio.
   </p>
 
   <p>
@@ -68,11 +68,9 @@ const faqSchema = {
   <section class="como-escolhemos">
     <h2>Como escolhemos</h2>
     <p>
-      Nenhum produto entra nessa lista sem um contra declarado (bloco
-      "Vale saber" em cada card). Preço sempre em faixa, nunca fixo: faixa
-      de preço muda com o tempo, valor fixo não. "Ainda sem avaliações
-      suficientes" significa que o produto está em análise, não que já foi
-      validado por compra real.
+      Nenhum produto entra nessa lista sem um contra declarado (bloco "Vale
+      saber" em cada card). Não mostramos preço aqui: ele muda toda hora, e
+      o valor certo é o do anúncio.
     </p>
   </section>
 
@@ -84,7 +82,6 @@ const faqSchema = {
           <tr>
             <th scope="col">Produto</th>
             <th scope="col">Zona</th>
-            <th scope="col">Preço</th>
             <th scope="col">Selo</th>
             <th scope="col"><span class="sr-only">Link</span></th>
           </tr>
@@ -94,7 +91,6 @@ const faqSchema = {
             <tr>
               <td data-label="Produto">{produto.nome}</td>
               <td data-label="Zona">{produto.zonaNome}</td>
-              <td data-label="Preço">{produto.precoMin === produto.precoMax ? `R$ ${produto.precoMin}` : `R$ ${produto.precoMin} a R$ ${produto.precoMax}`}</td>
               <td data-label="Selo">{produto.selo || "—"}</td>
               <td data-label="">
                 {produto.linkAmazon ? (
@@ -113,15 +109,14 @@ const faqSchema = {
   <section class="honestidade">
     <h2>Onde vale gastar mais, onde não faz diferença</h2>
     <p>
-      Embaixo da pia e bancada são as zonas onde o preço mais alto realmente
+      Embaixo da pia e bancada são as zonas onde investir mais realmente
       compra mais capacidade: o organizador de pia de dois andares aproveita
-      muito mais espaço vertical que a opção de R$ 20, e o kit de temperos
-      com 24 potes resolve tudo de uma vez, ao contrário dos modelos avulsos.
-      Já no armário de panelas não compensa gastar mais. Os três produtos
-      da lista ficam entre R$ 27 e R$ 85, todos com nota acima de 4,8, então
-      o mais barato já resolve bem. Na despensa, vidro x plástico é questão
-      de material (peso e resistência ao forno), não de qualidade: não existe
-      opção "melhor" ali, só a que serve mais pro seu uso.
+      muito mais espaço vertical que a opção mais simples, e o kit de
+      temperos com 24 potes resolve tudo de uma vez, ao contrário dos
+      modelos avulsos. Já no armário de panelas, a opção mais simples tende
+      a resolver bem. Na despensa, vidro x plástico é questão de material
+      (peso e resistência ao forno), não de qualidade: não existe opção
+      "melhor" ali, só a que serve mais pro seu uso.
     </p>
   </section>
 
@@ -189,11 +184,10 @@ const faqSchema = {
       overflow-wrap: break-word;
     }
     th { color: var(--cor-texto-suave); font-weight: 600; font-size: 0.75rem; text-transform: uppercase; }
-    th:nth-child(1), td:nth-child(1) { width: 29%; }
-    th:nth-child(2), td:nth-child(2) { width: 12%; }
-    th:nth-child(3), td:nth-child(3) { width: 18%; }
+    th:nth-child(1), td:nth-child(1) { width: 40%; }
+    th:nth-child(2), td:nth-child(2) { width: 20%; }
+    th:nth-child(3), td:nth-child(3) { width: 20%; }
     th:nth-child(4), td:nth-child(4) { width: 20%; }
-    th:nth-child(5), td:nth-child(5) { width: 21%; }
     .botao-tabela {
       display: inline-block;
       background: var(--cor-acento);
@@ -233,7 +227,6 @@ const faqSchema = {
         white-space: normal;
         width: auto !important;
       }
-      td[data-label="Preço"] { white-space: nowrap; }
       td[data-label]:not([data-label=""])::before {
         content: attr(data-label);
         display: block;

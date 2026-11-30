@@ -45,15 +45,15 @@ const faqSchema = {
 ---
 <Layout
   title="Organização de sala: estante, sapateira e cabos"
-  description="Estante, sapateira e organizador de cabos pesquisados na Amazon, com preço, nota e o ponto fraco de cada um, pra organizar a sala sem chute."
+  description="Estante, sapateira e organizador de cabos pesquisados na Amazon, com o ponto fraco de cada um, pra organizar a sala sem chute."
 >
   <p><a href="/">← Início</a></p>
   <h1>Organização de sala de estar: estante, sapateira e cabos</h1>
   <p class="atualizado">Atualizado em setembro de 2026</p>
 
   <p class="atualizado">
-    Todos os produtos abaixo foram pesquisados na Amazon, com preço, nota e
-    avaliações reais.
+    Todos os produtos abaixo foram pesquisados na Amazon. Preço e
+    disponibilidade você confere no anúncio.
   </p>
 
   <p>
@@ -79,7 +79,6 @@ const faqSchema = {
           <tr>
             <th scope="col">Produto</th>
             <th scope="col">Zona</th>
-            <th scope="col">Preço</th>
             <th scope="col">Selo</th>
             <th scope="col"><span class="sr-only">Link</span></th>
           </tr>
@@ -89,7 +88,6 @@ const faqSchema = {
             <tr>
               <td data-label="Produto">{produto.nome}</td>
               <td data-label="Zona">{produto.zonaNome}</td>
-              <td data-label="Preço">{produto.precoMin === produto.precoMax ? `R$ ${produto.precoMin}` : `R$ ${produto.precoMin} a R$ ${produto.precoMax}`}</td>
               <td data-label="Selo">{produto.selo || "—"}</td>
               <td data-label="">
                 <a class="botao-tabela" href={produto.linkAmazon} rel="sponsored nofollow">Ver preço</a>
@@ -104,14 +102,12 @@ const faqSchema = {
   <section class="honestidade">
     <h2>Onde vale gastar mais, onde não faz diferença</h2>
     <p>
-      Na estante, a diferença entre a de 6 níveis (~R$293) e a compacta
-      (~R$244) é sobre capacidade vertical, não sobre qualidade. Escolha
-      pelo espaço de parede que você tem, não pelo preço. Na sapateira, os
-      R$85 de diferença entre a de 24 pares e a mais barata compram nota
-      mais alta (4,7 contra 4,2) e mais capacidade. Vale considerar se o
-      volume de sapatos justifica. Já em organizador de cabo, a diferença
-      de poucos reais entre as duas opções é só sobre método (mangueira
-      única x fixador individual), não sobre qualidade.
+      Na estante, a diferença entre a de 6 níveis e a compacta é sobre
+      capacidade vertical, não sobre qualidade. Escolha pelo espaço de
+      parede que você tem. Na sapateira, a de 24 pares leva mais volume que
+      a mais simples, vale considerar se a quantidade de sapatos justifica.
+      Já em organizador de cabo, a diferença entre as duas opções é só de
+      método (mangueira única x fixador individual), não de qualidade.
     </p>
   </section>
 
@@ -185,11 +181,10 @@ const faqSchema = {
       overflow-wrap: break-word;
     }
     th { color: var(--cor-texto-suave); font-weight: 600; font-size: 0.75rem; text-transform: uppercase; }
-    th:nth-child(1), td:nth-child(1) { width: 34%; }
-    th:nth-child(2), td:nth-child(2) { width: 18%; }
-    th:nth-child(3), td:nth-child(3) { width: 18%; }
-    th:nth-child(4), td:nth-child(4) { width: 16%; }
-    th:nth-child(5), td:nth-child(5) { width: 14%; }
+    th:nth-child(1), td:nth-child(1) { width: 40%; }
+    th:nth-child(2), td:nth-child(2) { width: 20%; }
+    th:nth-child(3), td:nth-child(3) { width: 20%; }
+    th:nth-child(4), td:nth-child(4) { width: 20%; }
     .botao-tabela {
       display: inline-block;
       background: var(--cor-acento);
@@ -236,7 +231,6 @@ const faqSchema = {
         white-space: normal;
         width: auto !important;
       }
-      td[data-label="Preço"] { white-space: nowrap; }
       td[data-label]:not([data-label=""])::before {
         content: attr(data-label);
         display: block;

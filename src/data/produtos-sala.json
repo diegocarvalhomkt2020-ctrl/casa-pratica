@@ -9,16 +9,13 @@
       "produtos": [
         {
           "id": "AMZ-SALA-01",
+          "nivel": 3,
+          "top3": 2,
           "nome": "VASAGLE Estante de Livros com 6 Níveis, 178,5cm",
           "imagem": "/images/produtos/vasagle-estante-livros-6-niveis.png",
           "selo": "Mais completa",
-          "precoMin": 293,
-          "precoMax": 359,
-          "nota": 4.4,
-          "avaliacoes": 2400,
           "pros": [
             "6 níveis de prateleira aberta, boa capacidade de organização vertical",
-            "Marca com bom volume de avaliações (2,4 mil) e nota consistente",
             "Disponível em 3 tamanhos, dá pra ajustar ao espaço"
           ],
           "contra": "Por ser alta (178,5cm) e estreita, recomenda-se fixar na parede pra estabilidade. Sem fixação, o risco de tombar aumenta com prateleiras muito carregadas.",
@@ -27,13 +24,11 @@
         },
         {
           "id": "AMZ-SALA-02",
+          "nivel": 3,
+          "top3": 3,
           "nome": "VASAGLE Estante de Livros Compacta, 107,7cm",
           "imagem": "/images/produtos/vasagle-estante-livros-compacta.png",
           "selo": "Mais compacta",
-          "precoMin": 244,
-          "precoMax": 299,
-          "nota": 4.4,
-          "avaliacoes": 1300,
           "pros": [
             "Mais baixa e estável que a versão de 6 níveis, menos risco de tombamento",
             "Mesma marca de confiança, disponível em 2 tamanhos",
@@ -53,38 +48,32 @@
       "produtos": [
         {
           "id": "AMZ-SALA-03",
+          "nivel": 2,
           "nome": "Sapateira Organizadora 6 Prateleiras, 24 Pares",
           "imagem": "/images/produtos/sapateira-organizadora-6-prateleiras-24-pares.png",
           "selo": "Maior capacidade",
-          "precoMin": 144,
-          "precoMax": 169,
-          "nota": 4.7,
-          "avaliacoes": 66,
           "pros": [
-            "Capacidade pra 24 pares, boa nota (4,7)",
+            "Capacidade pra 24 pares",
             "6 prateleiras, dá pra organizar por tipo de calçado",
             "Preço competitivo pra capacidade alta"
           ],
-          "contra": "Volume de avaliações ainda pequeno (66) comparado a outros organizadores mais estabelecidos da categoria.",
+          "contra": "É um modelo menos conhecido que outros organizadores da categoria: confira medidas e troca no anúncio.",
           "paraQuem": "Pra família com bastante calçado e pouco espaço de armário",
           "linkAmazon": "https://www.amazon.com.br/dp/B0GQLMPGF1?tag=dicasinteli05-20"
         },
         {
           "id": "AMZ-SALA-04",
+          "nivel": 2,
+          "top3": 1,
           "nome": "SONGMICS Sapateira de 3 Níveis, 20 a 24 Pares",
           "imagem": "/images/produtos/songmics-sapateira-3-niveis-20-24-pares.png",
           "selo": "Mais barata",
-          "precoMin": 59,
-          "precoMax": 69,
-          "nota": 4.2,
-          "avaliacoes": 11900,
           "pros": [
-            "A mais barata da categoria, com o maior volume de avaliações (quase 12 mil)",
             "Empilhável, montagem vertical ou invertida conforme o espaço",
             "Marca consolidada em organização doméstica"
           ],
-          "contra": "É a nota mais baixa desta lista (4,2) apesar do alto volume de vendas. Vale ler as avaliações recentes antes de decidir.",
-          "paraQuem": "Pra quem quer gastar pouco e não se importa com a nota um pouco mais baixa",
+          "contra": "Confira medidas e material com atenção no anúncio antes de decidir.",
+          "paraQuem": "Pra quem quer gastar pouco numa solução simples",
           "linkAmazon": "https://www.amazon.com.br/dp/B0BXCFR2XV?tag=dicasinteli05-20"
         }
       ]
@@ -97,16 +86,11 @@
       "produtos": [
         {
           "id": "AMZ-SALA-05",
+          "nivel": 1,
           "nome": "Sfor Organizador de Fios e Cabos, 19mm x 1,5m",
           "imagem": "/images/produtos/sfor-organizador-fios-cabos-19mm.png",
           "selo": "Mais barato",
-          "precoMin": 16,
-          "precoMax": 16,
-          "nota": 4.6,
-          "avaliacoes": 1200,
           "pros": [
-            "Preço muito baixo, selo de mais vendido da categoria",
-            "Nota alta (4,6) com bom volume de avaliações (1,2 mil)",
             "Agrupa vários cabos numa mangueira só, some com o emaranhado atrás do rack"
           ],
           "contra": "É uma peça única de 1,5m. Pra rack grande ou muitos aparelhos, pode ser necessário comprar mais de uma unidade.",
@@ -115,17 +99,13 @@
         },
         {
           "id": "AMZ-SALA-06",
+          "nivel": 1,
           "nome": "Abcfixadores Organizador de Cabos e Fios Oculto, Kit 6 Unidades",
           "imagem": "/images/produtos/abcfixadores-organizador-cabos-oculto-kit6.png",
           "selo": "Kit com mais peças",
-          "precoMin": 19,
-          "precoMax": 19,
-          "nota": 4.6,
-          "avaliacoes": 948,
           "pros": [
             "Vem com 6 unidades, melhor pra distribuir em vários pontos do rack ou mesa",
-            "Fixação oculta embaixo do móvel, cabo não fica visível",
-            "Nota consistente (4,6) com quase mil avaliações"
+            "Fixação oculta embaixo do móvel, cabo não fica visível"
           ],
           "contra": "É fixador individual por cabo, não agrupa vários cabos numa mangueira só como a opção Sfor. É mais trabalhoso de instalar se forem muitos fios.",
           "paraQuem": "Pra quem tem vários pontos de cabo espalhados e quer prender cada um no lugar certo",

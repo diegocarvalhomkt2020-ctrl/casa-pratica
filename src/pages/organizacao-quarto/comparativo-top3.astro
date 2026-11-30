@@ -3,7 +3,7 @@ import Layout from '../../layouts/Layout.astro';
 import dados from '../../data/produtos-quarto.json';
 
 const produtos = dados.zonas.flatMap((zona) => zona.produtos);
-const top3 = [...produtos].sort((a, b) => b.avaliacoes - a.avaliacoes).slice(0, 3);
+const top3 = [...produtos].filter((p) => p.top3).sort((a, b) => a.top3 - b.top3);
 
 const breadcrumbSchema = {
   "@context": "https://schema.org",
@@ -17,15 +17,15 @@ const breadcrumbSchema = {
 ---
 <Layout
   title="Comparativo Top 3 de organização de quarto"
-  description="Os 3 produtos mais avaliados pra organização de quarto, lado a lado, com preço, nota e o ponto fraco de cada um."
+  description="Três produtos pra organização de quarto lado a lado, com o ponto forte e o ponto fraco de cada um."
 >
   <p><a href="/organizacao-quarto/">← Organização de quarto</a></p>
   <h1>Comparativo Top 3: organização de quarto</h1>
   <p class="atualizado">Atualizado em setembro de 2026</p>
 
   <p>
-    Os 3 produtos mais avaliados da lista, lado a lado: preço, nota,
-    principal ponto forte e o ponto fraco que mais pesa na decisão.
+    Três produtos da lista lado a lado: principal ponto forte e o ponto
+    fraco que mais pesa na decisão.
   </p>
 
   <div class="tabela-wrap">
@@ -40,14 +40,6 @@ const breadcrumbSchema = {
         <tr>
           <th scope="row">Produto</th>
           {top3.map((p) => <td data-label="Produto"><strong>{p.nome}</strong></td>)}
-        </tr>
-        <tr>
-          <th scope="row">Preço</th>
-          {top3.map((p) => <td data-label="Preço">{p.precoMin === p.precoMax ? `R$ ${p.precoMin}` : `R$ ${p.precoMin} a R$ ${p.precoMax}`}</td>)}
-        </tr>
-        <tr>
-          <th scope="row">Nota</th>
-          {top3.map((p) => <td data-label="Nota">★ {p.nota} ({p.avaliacoes} avaliações)</td>)}
         </tr>
         <tr>
           <th scope="row">Maior ponto forte</th>
@@ -74,13 +66,11 @@ const breadcrumbSchema = {
   <section class="raciocinio">
     <h2>Qual dos 3 vence pra qual perfil</h2>
     <p>
-      O cabideiro SONGMICS é o mais avaliado (2.603 avaliações) e o
-      único com trilho duplo, mas ocupa 1 metro de largura por 59 cm e
-      custa bem mais que o mancebo. A colmeia Ordene é a mais barata da
-      lista (R$26) e resolve só a gaveta, com o contra das divisórias
-      que podem amassar. A mesa Leomonio é a mais firme das duas mesas
-      da lista (suporta 13,6 kg), mas custa mais que o dobro da Artely
-      e é estreita, com cerca de 18 cm de profundidade.
+      O cabideiro SONGMICS é o único com trilho duplo, mas ocupa 1 metro de
+      largura por 59 cm. A colmeia Ordene é a mais simples da lista e
+      resolve só a gaveta, com o contra das divisórias que podem amassar. A
+      mesa Leomonio é a mais firme das duas mesas da lista (suporta 13,6
+      kg), mas é estreita, com cerca de 18 cm de profundidade.
     </p>
   </section>
 

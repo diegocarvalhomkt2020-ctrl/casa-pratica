@@ -9,15 +9,12 @@
       "produtos": [
         {
           "id": "AMZ-LAV-01",
+          "nivel": 2,
+          "top3": 2,
           "nome": "Cesto de Roupa Suja com Alças em Bambu, Com Tampa",
           "imagem": "/images/produtos/cesto-roupa-suja-bambu-com-tampa.png",
-          "selo": "Mais avaliado",
-          "precoMin": 59,
-          "precoMax": 59,
-          "nota": 4.7,
-          "avaliacoes": 1700,
+          "selo": "Com tampa",
           "pros": [
-            "Bom volume de avaliações (1,7 mil) com nota alta",
             "Tampa esconde a roupa suja, forro removível facilita lavar",
             "Estrutura em bambu, mais resistente que opções só de tecido"
           ],
@@ -27,15 +24,12 @@
         },
         {
           "id": "AMZ-LAV-02",
+          "nivel": 1,
+          "top3": 3,
           "nome": "Cesto Organizador Multiuso 12L, Linha Flow",
           "imagem": "/images/produtos/cesto-organizador-multiuso-12l-flow.png",
-          "selo": "Escolha da Amazon",
-          "precoMin": 36,
-          "precoMax": 36,
-          "nota": 4.8,
-          "avaliacoes": 465,
+          "selo": "12 litros",
           "pros": [
-            "Selo \"Escolha da Amazon\" na categoria, nota mais alta (4,8)",
             "Disponível em 7 tamanhos, ajusta pro espaço certo",
             "Mais barato que a opção em bambu"
           ],
@@ -53,38 +47,31 @@
       "produtos": [
         {
           "id": "AMZ-LAV-03",
+          "nivel": 2,
+          "top3": 1,
           "nome": "Varal de Chão 3 Andares Grande, Dobrável Retrátil",
           "imagem": "/images/produtos/varal-chao-3-andares-dobravel-retratil.png",
-          "selo": "Mais vendido",
-          "precoMin": 78,
-          "precoMax": 110,
-          "nota": 4.4,
-          "avaliacoes": 6000,
+          "selo": "3 andares",
           "pros": [
-            "Disparado o mais vendido da categoria (6 mil avaliações, mais de 900 compras no mês)",
             "3 andares, boa capacidade pra secar bastante roupa de uma vez",
             "Com rodinhas, fácil de mover"
           ],
-          "contra": "Nota um pouco mais baixa (4,4) que a opção Powermaid desta lista. Volume alto de vendas também significa mais relatos variados de experiência.",
-          "paraQuem": "Pra quem quer o mais popular do mercado e tem bastante roupa pra secar de uma vez",
+          "contra": "Confira medidas e capacidade antes de escolher entre ele e o Powermaid desta lista.",
+          "paraQuem": "Pra quem tem bastante roupa pra secar de uma vez",
           "linkAmazon": "https://www.amazon.com.br/dp/B0DDF6S66V?tag=dicasinteli05-20"
         },
         {
           "id": "AMZ-LAV-04",
+          "nivel": 2,
           "nome": "Powermaid Varal de Chão Retrátil com Base Antiderrapante",
           "imagem": "/images/produtos/powermaid-varal-chao-retratil-base-antiderrapante.png",
-          "selo": "Escolha da Amazon",
-          "precoMin": 61,
-          "precoMax": 72,
-          "nota": 4.7,
-          "avaliacoes": 76,
+          "selo": "Antiderrapante",
           "pros": [
-            "Nota mais alta da categoria (4,7), selo \"Escolha da Amazon\"",
             "Base antiderrapante, mais estável em piso liso",
             "Suporta até 10kg de roupa"
           ],
-          "contra": "Volume de avaliações bem menor (76) que o modelo mais vendido, ou seja, menos histórico acumulado.",
-          "paraQuem": "Pra quem prioriza estabilidade e nota mais alta, mesmo com menos avaliações",
+          "contra": "É um modelo mais novo que o outro desta lista: confira a garantia e as condições de troca no anúncio.",
+          "paraQuem": "Pra quem prioriza estabilidade",
           "linkAmazon": "https://www.amazon.com.br/dp/B0DJHFDY3T?tag=dicasinteli05-20"
         }
       ]
@@ -97,35 +84,28 @@
       "produtos": [
         {
           "id": "AMZ-LAV-05",
+          "nivel": 1,
           "nome": "Organizador para Tanque de Parede, Linha Flow",
           "imagem": "/images/produtos/organizador-tanque-parede-flow.png",
           "selo": "Compacto",
-          "precoMin": 45,
-          "precoMax": 45,
-          "nota": 4.7,
-          "avaliacoes": 63,
           "pros": [
             "Instala direto na parede perto do tanque, sem ocupar bancada",
-            "Compacto e leve, nota alta (4,7)",
+            "Compacto e leve",
             "Mesma linha (Flow) do cesto multiuso desta lista, visual combinando"
           ],
-          "contra": "Volume de avaliações pequeno (63), produto ainda relativamente novo no mercado.",
+          "contra": "É um produto relativamente novo: confira a garantia no anúncio antes de comprar.",
           "paraQuem": "Pra quem quer manter produtos de limpeza fora da bancada, perto do tanque",
           "linkAmazon": "https://www.amazon.com.br/dp/B0GKPYDD2B?tag=dicasinteli05-20"
         },
         {
           "id": "AMZ-LAV-06",
+          "nivel": 2,
           "nome": "Prateleira Multiuso com Rodízios, 3 Andares, Arthi",
           "imagem": "/images/produtos/prateleira-multiuso-rodizios-3-andares-arthi.png",
           "selo": "Maior capacidade",
-          "precoMin": 80,
-          "precoMax": 144,
-          "nota": 4.7,
-          "avaliacoes": 439,
           "pros": [
             "3 andares, cabe detergente, amaciante, sabão em pó e mais numa peça só",
-            "Com rodízios, fácil de mover pra limpar atrás",
-            "Bom volume de avaliações (439) com nota alta"
+            "Com rodízios, fácil de mover pra limpar atrás"
           ],
           "contra": "É de plástico, não é o material mais durável a longo prazo comparado a estruturas de metal, mesmo sendo mais barato e leve.",
           "paraQuem": "Pra quem tem bastante produto de limpeza e quer organizar tudo numa estrutura só",

@@ -45,15 +45,15 @@ const faqSchema = {
 ---
 <Layout
   title="Organização de armário: cabide, caixa e sapateira"
-  description="Cabide, caixa organizadora e sapateira pesquisados na Amazon, com preço, nota e o ponto fraco de cada um, pra organizar o guarda-roupa sem chute."
+  description="Cabide, caixa organizadora e sapateira pesquisados na Amazon, com o ponto fraco de cada um, pra organizar o guarda-roupa sem chute."
 >
   <p><a href="/">← Início</a></p>
   <h1>Organização de armário: cabide, caixa e sapateira</h1>
   <p class="atualizado">Atualizado em setembro de 2026</p>
 
   <p class="atualizado">
-    Todos os produtos abaixo foram pesquisados na Amazon, com preço, nota e
-    avaliações reais.
+    Todos os produtos abaixo foram pesquisados na Amazon. Preço e
+    disponibilidade você confere no anúncio.
   </p>
 
   <p>
@@ -67,8 +67,8 @@ const faqSchema = {
     <p>
       Nenhum produto entra nessa lista sem um contra declarado (bloco "Vale
       saber" em cada card), tirado da ficha técnica e das características
-      reais do produto. Preço sempre em faixa, nunca fixo: faixa de preço
-      muda com o tempo, valor fixo não.
+      reais do produto. Não mostramos preço aqui: ele muda toda hora, e o
+      valor certo é o do anúncio.
     </p>
   </section>
 
@@ -80,7 +80,6 @@ const faqSchema = {
           <tr>
             <th scope="col">Produto</th>
             <th scope="col">Zona</th>
-            <th scope="col">Preço</th>
             <th scope="col">Selo</th>
             <th scope="col"><span class="sr-only">Link</span></th>
           </tr>
@@ -90,7 +89,6 @@ const faqSchema = {
             <tr>
               <td data-label="Produto">{produto.nome}</td>
               <td data-label="Zona">{produto.zonaNome}</td>
-              <td data-label="Preço">{produto.precoMin === produto.precoMax ? `R$ ${produto.precoMin}` : `R$ ${produto.precoMin} a R$ ${produto.precoMax}`}</td>
               <td data-label="Selo">{produto.selo || "—"}</td>
               <td data-label="">
                 <a class="botao-tabela" href={produto.linkAmazon} rel="sponsored nofollow">Ver preço</a>
@@ -105,18 +103,15 @@ const faqSchema = {
   <section class="honestidade">
     <h2>Onde vale gastar mais, onde não faz diferença</h2>
     <p>
-      Nos cabides, o kit de veludo (R$123 por 30 peças) sai mais barato por
-      unidade do que o kit de madeira (R$63 por 10 peças): R$4,10 contra
-      R$6,30 cada. Se o objetivo é só economizar espaço, o de veludo vence
-      até no preço. Nas caixas, a diferença de R$40 pra R$123 não é sobre
-      qualidade, é sobre função: bolsa de tecido dobra e cabe em qualquer
-      canto, caixa rígida empilha com segurança, e a com divisória mantém
-      peça separada por tipo. Já na sapateira, pagar R$36 a mais pela versão
-      de 9 níveis (R$128) em vez da de 3 níveis (R$92) compensa bastante,
-      porque a capacidade quase triplica (18 para 40-50 pares) por menos de
-      40% de aumento no preço. A sapateira estreita da VASAGLE custa mais
-      caro não por ser melhor, mas por resolver um problema específico de
-      espaço apertado.
+      Nos cabides, o kit de veludo vem com 30 peças e o de madeira com 10.
+      Se o objetivo é economizar espaço, o de veludo atende melhor. Nas
+      caixas, a diferença não é só de qualidade, é de função: bolsa de
+      tecido dobra e cabe em qualquer canto, caixa rígida empilha com
+      segurança, e a com divisória mantém peça separada por tipo. Na
+      sapateira, a versão de 9 níveis leva bem mais pares que a de 3 níveis
+      (40 a 50 contra 18), então compensa pra quem tem muito sapato. A
+      sapateira estreita da VASAGLE não é melhor que as outras: ela resolve
+      um problema específico de espaço apertado.
     </p>
   </section>
 
@@ -190,11 +185,10 @@ const faqSchema = {
       overflow-wrap: break-word;
     }
     th { color: var(--cor-texto-suave); font-weight: 600; font-size: 0.75rem; text-transform: uppercase; }
-    th:nth-child(1), td:nth-child(1) { width: 34%; }
-    th:nth-child(2), td:nth-child(2) { width: 18%; }
-    th:nth-child(3), td:nth-child(3) { width: 18%; }
-    th:nth-child(4), td:nth-child(4) { width: 16%; }
-    th:nth-child(5), td:nth-child(5) { width: 14%; }
+    th:nth-child(1), td:nth-child(1) { width: 40%; }
+    th:nth-child(2), td:nth-child(2) { width: 20%; }
+    th:nth-child(3), td:nth-child(3) { width: 20%; }
+    th:nth-child(4), td:nth-child(4) { width: 20%; }
     .botao-tabela {
       display: inline-block;
       background: var(--cor-acento);
@@ -241,7 +235,6 @@ const faqSchema = {
         white-space: normal;
         width: auto !important;
       }
-      td[data-label="Preço"] { white-space: nowrap; }
       td[data-label]:not([data-label=""])::before {
         content: attr(data-label);
         display: block;

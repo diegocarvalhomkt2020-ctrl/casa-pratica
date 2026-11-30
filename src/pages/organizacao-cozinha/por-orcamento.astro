@@ -10,22 +10,22 @@ const todosProdutos = zonas.flatMap((zona) =>
 
 const faixas = [
   {
-    id: 'ate-50',
-    titulo: 'Até R$ 50',
+    id: 'entrada',
+    titulo: 'Para gastar menos',
     texto: 'A faixa mais barata da lista. Resolve zonas pequenas e específicas, sem grande investimento.',
-    produtos: todosProdutos.filter((p) => p.precoMin < 50),
+    produtos: todosProdutos.filter((p) => p.nivel === 1),
   },
   {
-    id: '50-a-150',
-    titulo: 'De R$ 50 a R$ 150',
+    id: 'meio',
+    titulo: 'Meio-termo',
     texto: 'Faixa intermediária: produtos mais robustos ou com mais peças, pra zonas que exigem mais estrutura.',
-    produtos: todosProdutos.filter((p) => p.precoMin >= 50 && p.precoMin < 150),
+    produtos: todosProdutos.filter((p) => p.nivel === 2),
   },
   {
-    id: 'acima-150',
-    titulo: 'Acima de R$ 150',
+    id: 'maior',
+    titulo: 'Para investir mais',
     texto: 'O investimento mais alto da lista, geralmente por ser um produto maior, importado ou com mais peças.',
-    produtos: todosProdutos.filter((p) => p.precoMin >= 150),
+    produtos: todosProdutos.filter((p) => p.nivel === 3),
   },
 ];
 
@@ -41,7 +41,7 @@ const breadcrumbSchema = {
 ---
 <Layout
   title="Organização de cozinha por orçamento"
-  description="Os produtos de organização de cozinha separados por faixa de preço, do mais barato ao mais caro, pra decidir por onde começar com o que você tem pra gastar."
+  description="Os produtos de organização de cozinha separados por quanto você quer gastar, pra decidir por onde começar."
 >
   <p><a href="/organizacao-cozinha/">← Organização de cozinha, zona por zona</a></p>
   <h1>Organização de cozinha por orçamento</h1>
@@ -49,24 +49,23 @@ const breadcrumbSchema = {
 
   <p>
     Nem sempre dá pra organizar a cozinha inteira de uma vez. Aqui os mesmos
-    produtos do guia principal estão separados por faixa de preço, pra você
-    decidir por onde começar de acordo com o que tem disponível pra gastar
-    agora.
+    produtos do guia principal estão separados por quanto você quer gastar,
+    pra decidir por onde começar. A divisão vem da nossa pesquisa: confira o
+    valor atual no anúncio.
   </p>
 
   <section class="raciocinio">
     <h2>O que muda de verdade entre as faixas</h2>
     <p>
-      Até R$50 você resolve um problema pontual, mas com pouca margem de
-      erro: peças simples de plástico que racham se caírem, sem recurso
-      extra como etiqueta ou vedação hermética. Na faixa de R$50 a R$150
-      já são kits mais completos, com mais peças ou material melhor, mas
-      mais de uma avaliação real aponta que o tamanho chega menor do que
-      sugerem as fotos, então vale conferir as medidas exatas antes de
-      comprar. Acima de R$150 estão as estruturas maiores, de duas
-      bandejas ou com dezenas de potes, boa parte delas produto importado
-      (Amazon Global), o que muda o prazo de entrega e às vezes encurta o
-      prazo de devolução pra 7 dias em vez dos 30 dias padrão da Amazon.
+      No grupo pra gastar menos você resolve um problema pontual, mas com
+      pouca margem de erro: peças simples de plástico que racham se caírem,
+      sem recurso extra como etiqueta ou vedação hermética. No meio-termo já
+      são kits mais completos, com mais peças ou material melhor, mas o
+      tamanho pode ser menor do que sugerem as fotos, então vale conferir as
+      medidas exatas antes de comprar. No grupo pra investir mais estão as
+      estruturas maiores, de duas bandejas ou com dezenas de potes, boa
+      parte delas produto importado (Amazon Global), o que muda o prazo de
+      entrega e pode encurtar o prazo de devolução.
     </p>
   </section>
 

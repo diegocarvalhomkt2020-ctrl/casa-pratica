@@ -3,7 +3,7 @@ import Layout from '../../layouts/Layout.astro';
 import dados from '../../data/produtos-sala.json';
 
 const produtos = dados.zonas.flatMap((zona) => zona.produtos);
-const top3 = [...produtos].sort((a, b) => b.avaliacoes - a.avaliacoes).slice(0, 3);
+const top3 = [...produtos].filter((p) => p.top3).sort((a, b) => a.top3 - b.top3);
 
 const breadcrumbSchema = {
   "@context": "https://schema.org",
@@ -17,15 +17,15 @@ const breadcrumbSchema = {
 ---
 <Layout
   title="Comparativo Top 3 de sala de estar"
-  description="Os 3 produtos mais avaliados pra organização de sala de estar, lado a lado, com preço, nota e o ponto fraco de cada um."
+  description="Três produtos pra organização de sala de estar lado a lado, com o ponto forte e o ponto fraco de cada um."
 >
   <p><a href="/organizacao-sala/">← Organização de sala de estar</a></p>
   <h1>Comparativo Top 3: organização de sala de estar</h1>
   <p class="atualizado">Atualizado em setembro de 2026</p>
 
   <p>
-    Os 3 produtos mais avaliados da lista, lado a lado: preço, nota,
-    principal ponto forte e o ponto fraco que mais pesa na decisão.
+    Três produtos da lista lado a lado: principal ponto forte e o ponto
+    fraco que mais pesa na decisão.
   </p>
 
   <div class="tabela-wrap">
@@ -40,14 +40,6 @@ const breadcrumbSchema = {
         <tr>
           <th scope="row">Produto</th>
           {top3.map((p) => <td data-label="Produto"><strong>{p.nome}</strong></td>)}
-        </tr>
-        <tr>
-          <th scope="row">Preço</th>
-          {top3.map((p) => <td data-label="Preço">{p.precoMin === p.precoMax ? `R$ ${p.precoMin}` : `R$ ${p.precoMin} a R$ ${p.precoMax}`}</td>)}
-        </tr>
-        <tr>
-          <th scope="row">Nota</th>
-          {top3.map((p) => <td data-label="Nota">★ {p.nota} ({p.avaliacoes} avaliações)</td>)}
         </tr>
         <tr>
           <th scope="row">Maior ponto forte</th>
@@ -74,14 +66,12 @@ const breadcrumbSchema = {
   <section class="raciocinio">
     <h2>Qual dos 3 vence pra qual perfil</h2>
     <p>
-      A sapateira SONGMICS é a mais avaliada e a mais barata das três, mas
-      é justamente a nota mais baixa de toda a lista (4,2) apesar do
-      volume alto de vendas, vale ler as avaliações recentes antes de
-      decidir. A estante de 6 níveis é a segunda mais avaliada e a de
-      maior capacidade, mas por ser alta e estreita precisa fixar na
-      parede pra não correr risco de tombar com prateleira carregada. Já a
-      estante compacta é a opção mais segura de espaço, só que guarda
-      menos coisa no mesmo trecho de parede.
+      A sapateira SONGMICS é a mais simples das três, então confira medidas
+      e material no anúncio antes de decidir. A estante de 6 níveis é a de
+      maior capacidade, mas por ser alta e estreita precisa fixar na parede
+      pra não correr risco de tombar com prateleira carregada. Já a estante
+      compacta é a opção mais segura de espaço, só que guarda menos coisa no
+      mesmo trecho de parede.
     </p>
   </section>
 

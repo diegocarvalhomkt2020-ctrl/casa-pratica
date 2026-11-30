@@ -7,22 +7,16 @@ const produtos = dados.zonas.flatMap((zona) => zona.produtos);
 
 const faixas = [
   {
-    id: 'ate-50',
-    titulo: 'Até R$ 50',
+    id: 'entrada',
+    titulo: 'Para gastar menos',
     texto: 'A faixa mais barata: cesto multiuso e varal, resolve rápido.',
-    produtos: produtos.filter((p) => p.precoMin < 50),
+    produtos: produtos.filter((p) => p.nivel === 1),
   },
   {
-    id: '50-a-100',
-    titulo: 'De R$ 50 a R$ 100',
+    id: 'maior',
+    titulo: 'Para investir mais',
     texto: 'Faixa intermediária: varal com base antiderrapante, prateleira com rodízio.',
-    produtos: produtos.filter((p) => p.precoMin >= 50 && p.precoMin < 100),
-  },
-  {
-    id: 'acima-100',
-    titulo: 'Acima de R$ 100',
-    texto: 'O investimento mais alto da lista: mais capacidade e estrutura.',
-    produtos: produtos.filter((p) => p.precoMin >= 100),
+    produtos: produtos.filter((p) => p.nivel === 2),
   },
 ];
 
@@ -38,29 +32,28 @@ const breadcrumbSchema = {
 ---
 <Layout
   title="Organização de lavanderia por orçamento"
-  description="Cesto de roupa, varal e produtos de limpeza separados por faixa de preço, do mais barato ao mais completo, pra decidir por onde começar."
+  description="Cesto de roupa, varal e produtos de limpeza separados por quanto você quer gastar, do mais simples ao mais completo."
 >
   <p><a href="/organizacao-lavanderia/">← Organização de lavanderia</a></p>
   <h1>Organização de lavanderia por orçamento</h1>
   <p class="atualizado">Atualizado em setembro de 2026</p>
 
   <p>
-    Os mesmos produtos do guia principal, separados por faixa de preço,
-    pra você decidir por onde começar de acordo com o que tem disponível
-    pra gastar agora.
+    Os mesmos produtos do guia principal, separados por quanto você quer
+    gastar, pra decidir por onde começar. A divisão vem da nossa pesquisa:
+    confira o valor atual no anúncio.
   </p>
 
   <section class="raciocinio">
     <h2>O que muda de verdade entre as faixas</h2>
     <p>
-      Até R$50 as duas opções abrem mão de algo: o cesto sem tampa deixa a
-      roupa suja visível, e o organizador de tanque ainda tem poucas
-      avaliações por ser mais novo no mercado. Na faixa de R$50 a R$100
-      estão o cesto de bambu (estrutura rígida, ocupa espaço fixo, não dá
-      pra guardar achatado quando vazio), o varal mais vendido (nota um
-      pouco menor que a opção Powermaid da mesma faixa) e a prateleira de
-      plástico (mais leve e barata, mas menos durável a longo prazo que
-      uma estrutura de metal).
+      No grupo pra gastar menos as duas opções abrem mão de algo: o cesto
+      sem tampa deixa a roupa suja visível, e o organizador de tanque é um
+      produto mais novo, então confira a garantia. No grupo pra investir
+      mais estão o cesto de bambu (estrutura rígida, ocupa espaço fixo, não
+      dá pra guardar achatado quando vazio), o varal de chão e a prateleira
+      de plástico (mais leve, mas menos durável a longo prazo que uma
+      estrutura de metal).
     </p>
   </section>
 

@@ -1,39 +1,14 @@
 ---
 const { produto } = Astro.props;
 const {
-  nome, selo, precoMin, precoMax, nota, avaliacoes, avaliacoesObs,
-  pros, contra, paraQuem, linkAmazon, imagem
+  nome, selo, pros, contra, paraQuem, linkAmazon, imagem
 } = produto;
 
-const imagemAbsoluta = imagem ? new URL(imagem, Astro.site).href : undefined;
-
-const schema = nota && {
-  "@context": "https://schema.org",
-  "@type": "Product",
-  name: nome,
-  ...(imagemAbsoluta && { image: imagemAbsoluta }),
-  ...(paraQuem && { description: paraQuem }),
-  offers: {
-    "@type": "AggregateOffer",
-    priceCurrency: "BRL",
-    lowPrice: precoMin,
-    highPrice: precoMax,
-    offerCount: 1,
-  },
-};
 ---
 <div class="card">
   {imagem && <img class="foto" src={imagem} alt={nome} width="660" height="220" loading="lazy" />}
   {selo && <p class="selo">{selo}</p>}
   <h3>{nome}</h3>
-
-  <p class="prova-social">
-    {nota
-      ? `★ ${nota} (${avaliacoes} avaliações${avaliacoesObs ? ` ${avaliacoesObs}` : ""} na Amazon)`
-      : "Ainda sem avaliações suficientes"}
-  </p>
-
-  <p class="preco">{precoMin === precoMax ? `R$ ${precoMin}` : `R$ ${precoMin} a R$ ${precoMax}`}</p>
 
   <ul class="pros">
     {pros.map((p) => <li>{p}</li>)}
@@ -51,8 +26,6 @@ const schema = nota && {
     )}
   </div>
 </div>
-
-{schema && <script type="application/ld+json" set:html={JSON.stringify(schema)} />}
 
 <style>
   .card {
@@ -80,8 +53,6 @@ const schema = nota && {
     font-weight: 600;
   }
   h3 { margin: 0 0 0.4rem; font-size: 1.05rem; }
-  .prova-social { margin: 0 0 0.4rem; font-size: 0.88rem; color: var(--cor-texto-suave); }
-  .preco { font-weight: 700; margin: 0 0 0.75rem; }
   .pros { margin: 0 0 0.75rem; padding-left: 1.1rem; }
   .pros li { margin-bottom: 0.25rem; }
   .vale-saber {

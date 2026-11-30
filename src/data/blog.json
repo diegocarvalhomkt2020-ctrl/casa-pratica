@@ -45,7 +45,7 @@
         },
         {
           "tipo": "paragrafo",
-          "texto": "É a solução mais comum em apartamento porque dobra e guarda atrás de uma porta, sem furar parede. O contra é físico: aberto e cheio, ocupa um bom pedaço do cômodo. Na página de lavanderia comparamos os dois modelos que pesquisamos, de cerca de R$ 60 a R$ 110, com nota e o que cada um tem de contra."
+          "texto": "É a solução mais comum em apartamento porque dobra e guarda atrás de uma porta, sem furar parede. O contra é físico: aberto e cheio, ocupa um bom pedaço do cômodo. Na página de lavanderia comparamos os dois modelos que pesquisamos, com o que cada um tem de contra."
         },
         {
           "tipo": "subtitulo",
@@ -140,11 +140,10 @@
         "nota": 4.8,
         "avaliacoes": 134,
         "pros": [
-          "Nota 4,8 com 134 avaliações, 88% delas de 5 estrelas",
           "O kit traz organizador de ovos pra 18 unidades, uma caixa com tampa de 5 litros e uma caixa com cesto de 5 litros",
           "Transparente e empilhável, dá pra ver o conteúdo sem abrir. Um comprador destaca que a caixa de salada ajuda a conservar as folhas por mais tempo"
         ],
-        "contra": "O preço de R$ 120 é alto perto de potes comuns e as 134 avaliações são bem menos que as de outros kits do tipo. É de acrílico, e uma compradora relatou que uma peça veio com a tampa lascada e que dá a impressão de trincar com descuido.",
+        "contra": "É caro perto de potes comuns. É de acrílico, então confira a tampa quando chegar e evite batidas, porque pode lascar ou trincar.",
         "paraQuem": "Pra quem quer padronizar a geladeira com caixas transparentes empilháveis. Meça a prateleira antes, principalmente em geladeira pequena.",
         "linkAmazon": "https://www.amazon.com.br/dp/B093XPSQFV?tag=dicasinteli05-20"
       },
@@ -218,13 +217,12 @@
       ],
       "produtoDestaque": {
         "nome": "Sanol Evita Mofo (Sanol Sec) - Kit 4x100g",
-        "selo": "Mais avaliado",
+        "selo": "3 fragrâncias",
         "precoMin": 30,
         "precoMax": 30,
         "nota": 4.8,
         "avaliacoes": 3400,
         "pros": [
-          "Nota mais alta da categoria (4,8) com o maior volume de avaliação disparado (3,4 mil)",
           "Kit com 3 fragrâncias diferentes (Neutro, Lavanda, Baby), rende pros principais ambientes da casa",
           "Não precisa de tomada nem manutenção, só trocar quando o compartimento de água enche"
         ],
@@ -299,9 +297,9 @@
         {
           "tipo": "lista",
           "itens": [
-            "Sevenblue de 2 andares (R$210 a R$230, nota 4,5): é importado, uma garrafa muito grande pode não caber na gaveta e o prazo de devolução é de 7 dias, menor que o padrão",
-            "Tramontina Plurale (R$74 a R$90, nota 4,8): a bandeja que recolhe água é difícil de tirar pra limpar, segundo uma avaliação",
-            "OU Organizador de Pia Duplo (R$20 a R$25, nota 4,8): não tem furinhos de escoamento, e a água da esponja fica empoçada, segundo mais de uma avaliação"
+            "Sevenblue de 2 andares: é importado, uma garrafa muito grande pode não caber na gaveta e o prazo de devolução é de 7 dias, menor que o padrão",
+            "Tramontina Plurale: a bandeja que recolhe água pode ser difícil de tirar pra limpar",
+            "OU Organizador de Pia Duplo: confira o escoamento, porque a água da esponja pode ficar empoçada"
           ]
         },
         {
@@ -423,13 +421,12 @@
       ],
       "produtoDestaque": {
         "nome": "Ordene Conjunto de Sacos à Vácuo Vac Bag (4 sacos médios + bomba)",
-        "selo": "Mais de 3.500 avaliações",
+        "selo": "Com bomba",
         "precoMin": 52,
         "precoMax": 52,
         "nota": 4.7,
         "avaliacoes": 3520,
         "pros": [
-          "Nota 4,7 com 3.520 avaliações, 81% delas de 5 estrelas",
           "Vem com 4 sacos médios (45 x 65 cm) e uma bomba manual, pronto pra usar",
           "Reutilizável, e compradoras destacam que veda bem e o material é resistente"
         ],
@@ -502,9 +499,9 @@
         {
           "tipo": "lista",
           "itens": [
-            "Kit com 2 nichos (R$28 a R$35, nota 4,3): a cola só firma se a parede for limpa e desengordurada. Quem pula esse passo relata descolamento em poucos dias",
-            "Kit com 3 suportes de canto (R$27 a R$32, nota 4,2): a cola vem fraca em parte dos relatos, e as medidas reais chegam um pouco menores do que a foto sugere",
-            "Kit com 2 prateleiras com adesivo (R$54 a R$65, nota 4,1): o encaixe com parafuso é apontado como frágil e não vem com instrução de montagem"
+            "Kit com 2 nichos: a cola só firma se a parede for limpa e desengordurada. Pulando esse passo, pode descolar em poucos dias",
+            "Kit com 3 suportes de canto: a cola pode ser fraca, e vale conferir as medidas, que podem ficar um pouco menores do que a foto sugere",
+            "Kit com 2 prateleiras com adesivo: o encaixe com parafuso pede cuidado, e confira se vem instrução de montagem"
           ]
         },
         {
@@ -595,8 +592,8 @@
         {
           "tipo": "lista",
           "itens": [
-            "Sfor, mangueira de 1,5 m (R$16, nota 4,6): é uma peça única, e em rack grande ou com muitos aparelhos pode ser preciso comprar mais de uma",
-            "Abcfixadores, kit com 6 fixadores (R$19, nota 4,6): prende cada cabo individualmente e é mais trabalhoso de instalar se forem muitos fios"
+            "Sfor, mangueira de 1,5 m: é uma peça única, e em rack grande ou com muitos aparelhos pode ser preciso comprar mais de uma",
+            "Abcfixadores, kit com 6 fixadores: prende cada cabo individualmente e é mais trabalhoso de instalar se forem muitos fios"
           ]
         },
         {

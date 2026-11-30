@@ -9,35 +9,28 @@
       "produtos": [
         {
           "id": "AMZ-QUARTO-01",
+          "nivel": 1,
+          "top3": 2,
           "nome": "Ordene Organizador de Gaveta Tipo Colmeia, 24 compartimentos",
           "imagem": "/images/produtos/ordene-colmeia-24-compartimentos.png",
-          "selo": "Mais avaliada",
-          "precoMin": 26,
-          "precoMax": 26,
-          "nota": 4.6,
-          "avaliacoes": 1917,
+          "selo": "24 divisões",
           "pros": [
             "24 compartimentos numa peça só, medindo 31 x 33,5 x 9 cm",
-            "A mais barata da lista",
-            "Nota 4,6 com quase 1,9 mil avaliações"
+            "A mais barata da lista"
           ],
-          "contra": "Uma das avaliações recentes (3 de 5) diz que as divisões amassam com o tempo, então não é uma peça rígida. Mede 9 cm de altura, confira se cabe na sua gaveta.",
+          "contra": "É uma peça maleável, e as divisões podem amassar com o tempo. Mede 9 cm de altura, confira se cabe na sua gaveta.",
           "paraQuem": "Pra quem quer organizar meias e calcinhas gastando pouco",
           "linkAmazon": "https://www.amazon.com.br/dp/B078J855LF?tag=dicasinteli05-20"
         },
         {
           "id": "AMZ-QUARTO-02",
+          "nivel": 2,
           "nome": "Organizaplus Kit 12 Colmeias Organizadoras de Gaveta (4 P, 4 M e 4 G)",
           "imagem": "/images/produtos/organizaplus-kit-12-colmeias.png",
           "selo": "Kit completo",
-          "precoMin": 79,
-          "precoMax": 83,
-          "nota": 4.7,
-          "avaliacoes": 797,
           "pros": [
             "12 peças em 3 tamanhos, com 10 espaços cada, servem pra meia, cueca, camiseta e bermuda",
-            "Plástico transparente, dá pra ver o que tem em cada espaço",
-            "Nota 4,7 com quase 800 avaliações"
+            "Plástico transparente, dá pra ver o que tem em cada espaço"
           ],
           "contra": "As peças têm 10 cm de altura e 35 cm de comprimento, então só servem em gaveta com essa folga. Meça a gaveta antes de comprar o kit inteiro.",
           "paraQuem": "Pra quem quer organizar a gaveta toda, não só a de roupa íntima",
@@ -53,31 +46,25 @@
       "produtos": [
         {
           "id": "AMZ-QUARTO-03",
+          "nivel": 2,
           "nome": "Artely Mesa de Apoio Bis com Prateleiras",
           "imagem": "/images/produtos/artely-mesa-apoio-bis-branco.png",
           "selo": "Mais barata",
-          "precoMin": 116,
-          "precoMax": 141,
-          "nota": 4.7,
-          "avaliacoes": 489,
           "pros": [
             "Prateleiras abertas, com 25 x 33 x 78,5 cm",
-            "Fabricação nacional",
-            "Nota 4,7 com quase 500 avaliações"
+            "Fabricação nacional"
           ],
-          "contra": "Aguenta só 4 kg segundo a ficha técnica, então abajur pesado e pilha de livros passam do limite. Uma avaliação cita pés fracos e falta de numeração nas peças na hora de montar.",
+          "contra": "Aguenta só 4 kg segundo a ficha técnica, então abajur pesado e pilha de livros passam do limite. Na montagem, confira se os pés ficaram firmes.",
           "paraQuem": "Pra quem quer uma mesa simples e barata só pro básico da cabeceira",
           "linkAmazon": "https://www.amazon.com.br/dp/B076VV5M5C?tag=dicasinteli05-20"
         },
         {
           "id": "AMZ-QUARTO-04",
+          "nivel": 3,
+          "top3": 3,
           "nome": "Leomonio Mesa Lateral Estreita ZBZ01, com cesta",
           "imagem": "/images/produtos/leomonio-mesa-lateral-estreita-zbz01.png",
-          "selo": "Mais avaliada",
-          "precoMin": 330,
-          "precoMax": 330,
-          "nota": 4.6,
-          "avaliacoes": 1378,
+          "selo": "Aguenta 13,6 kg",
           "pros": [
             "Suporta até 13,6 kg, mais que o triplo da Artely",
             "Estrutura de ferro, com cesta de tecido oxford lavável",
@@ -97,31 +84,25 @@
       "produtos": [
         {
           "id": "AMZ-QUARTO-05",
+          "nivel": 1,
           "nome": "Kontuz Mancebo Cabideiro de Chão, 12 ganchos",
           "imagem": "/images/produtos/kontuz-mancebo-12-ganchos.png",
           "selo": "Mais barata",
-          "precoMin": 47,
-          "precoMax": 55,
-          "nota": 4.4,
-          "avaliacoes": 1067,
           "pros": [
             "12 ganchos, 170 cm de altura e base antiderrapante de 55 x 55 cm",
-            "Suporta até 24 kg segundo o anúncio",
-            "Nota 4,4 com mais de mil avaliações"
+            "Suporta até 24 kg segundo o anúncio"
           ],
-          "contra": "É a nota mais baixa da lista (4,4). Avaliações citam montagem difícil: parafusos grossos e falta de manual de instruções.",
+          "contra": "A montagem pode dar trabalho: confira se o manual veio na caixa e teste os parafusos antes.",
           "paraQuem": "Pra quem quer um lugar pra casaco, bolsa e a roupa do dia gastando pouco",
           "linkAmazon": "https://www.amazon.com.br/dp/B0BTQ5F4KP?tag=dicasinteli05-20"
         },
         {
           "id": "AMZ-QUARTO-06",
+          "nivel": 3,
+          "top3": 1,
           "nome": "SONGMICS Cabideiro de Chão com Trilho Duplo e Rodízios",
           "imagem": "/images/produtos/songmics-cabideiro-chao-trilho-duplo.png",
           "selo": "Mais robusta",
-          "precoMin": 288,
-          "precoMax": 360,
-          "nota": 4.7,
-          "avaliacoes": 2603,
           "pros": [
             "Dois trilhos de 100 cm e prateleira embaixo pra sapatos",
             "Suporta até 90 kg no total, segundo o anúncio",

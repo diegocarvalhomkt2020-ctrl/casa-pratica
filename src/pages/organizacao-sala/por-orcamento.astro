@@ -7,22 +7,22 @@ const produtos = dados.zonas.flatMap((zona) => zona.produtos);
 
 const faixas = [
   {
-    id: 'ate-50',
-    titulo: 'Até R$ 50',
+    id: 'entrada',
+    titulo: 'Para gastar menos',
     texto: 'A faixa mais barata: organizador de cabos, resolve rápido e sem gastar muito.',
-    produtos: produtos.filter((p) => p.precoMin < 50),
+    produtos: produtos.filter((p) => p.nivel === 1),
   },
   {
-    id: '50-a-200',
-    titulo: 'De R$ 50 a R$ 200',
+    id: 'meio',
+    titulo: 'Meio-termo',
     texto: 'Faixa intermediária: sapateiras com mais capacidade.',
-    produtos: produtos.filter((p) => p.precoMin >= 50 && p.precoMin < 200),
+    produtos: produtos.filter((p) => p.nivel === 2),
   },
   {
-    id: 'acima-200',
-    titulo: 'Acima de R$ 200',
+    id: 'maior',
+    titulo: 'Para investir mais',
     texto: 'O investimento mais alto da lista: estantes de livros, mais estrutura e capacidade.',
-    produtos: produtos.filter((p) => p.precoMin >= 200),
+    produtos: produtos.filter((p) => p.nivel === 3),
   },
 ];
 
@@ -38,31 +38,30 @@ const breadcrumbSchema = {
 ---
 <Layout
   title="Organização de sala de estar por orçamento"
-  description="Estante, sapateira e organizador de cabos separados por faixa de preço, do mais barato ao mais completo, pra decidir por onde começar."
+  description="Estante, sapateira e organizador de cabos separados por quanto você quer gastar, do mais simples ao mais completo, pra decidir por onde começar."
 >
   <p><a href="/organizacao-sala/">← Organização de sala de estar</a></p>
   <h1>Organização de sala de estar por orçamento</h1>
   <p class="atualizado">Atualizado em setembro de 2026</p>
 
   <p>
-    Os mesmos produtos do guia principal, separados por faixa de preço,
-    pra você decidir por onde começar de acordo com o que tem disponível
-    pra gastar agora.
+    Os mesmos produtos do guia principal, separados por quanto você quer
+    gastar, pra decidir por onde começar. A divisão vem da nossa pesquisa:
+    confira o valor atual no anúncio.
   </p>
 
   <section class="raciocinio">
     <h2>O que muda de verdade entre as faixas</h2>
     <p>
-      Até R$50 os dois organizadores de cabo resolvem de formas diferentes:
-      a Sfor é uma mangueira única de 1,5m (pra rack grande, pode precisar
-      de mais de uma), a Abcfixadores prende cabo por cabo individualmente
-      (mais trabalhosa de instalar se forem muitos fios). Na faixa de R$50
-      a R$200 estão as sapateiras: a mais barata tem a nota mais baixa da
-      lista inteira apesar do volume alto de vendas, a de maior capacidade
-      ainda tem poucas avaliações acumuladas. Acima de R$200 são as
+      No grupo pra gastar menos, os dois organizadores de cabo resolvem de
+      formas diferentes: a Sfor é uma mangueira única de 1,5m (pra rack
+      grande, pode precisar de mais de uma), a Abcfixadores prende cabo por
+      cabo individualmente (mais trabalhosa de instalar se forem muitos
+      fios). No meio-termo estão as sapateiras: confira medidas e capacidade
+      no anúncio antes de escolher. No grupo pra investir mais ficam as
       estantes, e aqui o cuidado muda de categoria: a de 6 níveis é alta e
-      estreita, sem fixar na parede o risco de tombar aumenta com
-      prateleira muito carregada.
+      estreita, sem fixar na parede o risco de tombar aumenta com prateleira
+      muito carregada.
     </p>
   </section>
 

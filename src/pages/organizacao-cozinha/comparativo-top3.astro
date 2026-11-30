@@ -23,25 +23,18 @@ const breadcrumbSchema = {
   <p class="atualizado">Atualizado em agosto de 2026</p>
 
   <p>
-    Pra cada zona, os 3 produtos que pesquisamos lado a lado: preço, nota,
-    principal ponto forte e o contra que mais pesa na decisão. Pensado pra
-    quem já sabe qual zona quer resolver e só precisa escolher entre as
-    opções.
+    Pra cada zona, três produtos que pesquisamos lado a lado: principal
+    ponto forte e o contra que mais pesa na decisão. Pensado pra quem já
+    sabe qual zona quer resolver e só precisa escolher entre as opções.
   </p>
 
   <section class="raciocinio">
     <h2>Um padrão que se repete zona a zona</h2>
     <p>
-      O produto mais avaliado quase nunca é o mais barato nem o de nota
-      mais alta, geralmente é o que tem mais gente confirmando que funciona
-      no uso real. A nota mais alta absoluta costuma vir de produtos com
-      poucas avaliações ainda, como a prateleira aramada da Future (4,9,
-      só 573 avaliações) ou o porta-tempero giratório (4,9, só 158), então
-      vale ler os comentários recentes antes de decidir só pela nota. E
+      Antes de decidir, meça o espaço e confira o material no anúncio. E
       quando o produto é importado (Amazon Global, caso do organizador de
       pia Sevenblue e do organizador de temperos SWOMMOLY), o prazo de
-      entrega e de devolução mudam, isso pesa mais que preço ou nota na
-      hora de decidir com urgência.
+      entrega e de devolução mudam, e isso pesa muito se você tem urgência.
     </p>
   </section>
 
@@ -60,14 +53,6 @@ const breadcrumbSchema = {
             <tr>
               <th scope="row">Produto</th>
               {zona.produtos.map((p) => <td data-label="Produto"><strong>{p.nome}</strong></td>)}
-            </tr>
-            <tr>
-              <th scope="row">Preço</th>
-              {zona.produtos.map((p) => <td data-label="Preço">{p.precoMin === p.precoMax ? `R$ ${p.precoMin}` : `R$ ${p.precoMin} a R$ ${p.precoMax}`}</td>)}
-            </tr>
-            <tr>
-              <th scope="row">Nota</th>
-              {zona.produtos.map((p) => <td data-label="Nota">★ {p.nota} ({p.avaliacoes} avaliações{p.avaliacoesObs ? ` ${p.avaliacoesObs}` : ""})</td>)}
             </tr>
             <tr>
               <th scope="row">Maior ponto forte</th>

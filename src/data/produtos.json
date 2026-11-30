@@ -9,17 +9,13 @@
       "produtos": [
         {
           "id": "AMZ-DESP-01",
+          "nivel": 2,
           "nome": "Kit 10 Potes de Vidro Herméticos 640ml com 4 Travas",
           "imagem": "/images/produtos/potes-vidro-hermeticos-despensa.png",
-          "selo": "Mais vendido",
-          "precoMin": 90,
-          "precoMax": 110,
-          "nota": 4.7,
-          "avaliacoes": 807,
+          "selo": "Vidro refratário",
           "pros": [
             "Vidro refratário: vai do freezer direto pro forno e micro-ondas, sem trocar de recipiente",
-            "Vedação com 4 travas evita vazamento de verdade, segundo quem já comprou",
-            "Mais de 5 mil compras no último mês, com nota 4,7 em 807 avaliações"
+            "Vedação com 4 travas evita vazamento de verdade, segundo quem já comprou"
           ],
           "contra": "É de vidro, então pesa mais que um kit de plástico e quebra se cair. Não vem com etiquetas pra identificar o conteúdo.",
           "paraQuem": "Pra quem quer durabilidade e não se importa com o peso extra do vidro",
@@ -27,33 +23,26 @@
         },
         {
           "id": "AMZ-DESP-02",
+          "nivel": 2,
           "nome": "Kit 10 Potes Herméticos com Etiquetas e Caneta",
           "imagem": "/images/produtos/potes-etiquetados-despensa.png",
-          "selo": "Mais avaliado",
-          "precoMin": 95,
-          "precoMax": 105,
-          "nota": 4.6,
-          "avaliacoes": 4000,
+          "selo": "Com etiquetas",
           "pros": [
             "Vem com etiquetas e caneta pra identificar o conteúdo, diferencial que o kit de vidro não tem",
-            "Fecha hermeticamente de verdade, sem precisar insistir no encaixe, segundo avaliações",
+            "Fecha com vedação hermética",
             "Protege bem contra umidade, aprovado por quem mora em cidade úmida"
           ],
-          "contra": "É um pouco alto: pode não caber em prateleiras baixas, vale medir antes. Algumas tampas não encaixam fácil de primeira, segundo avaliação real.",
+          "contra": "É um pouco alto: pode não caber em prateleiras baixas, vale medir antes. Confira também o encaixe das tampas, que pode não ser fácil de primeira.",
           "paraQuem": "Pra quem quer rotular tudo e não se importa com o pote não ser de vidro",
           "linkAmazon": "https://www.amazon.com.br/dp/B0DFY753G9?tag=dicasinteli05-20"
         },
         {
           "id": "AMZ-DESP-03",
+          "nivel": 2,
           "nome": "Kit 6 Potes de Vidro Borossilicato 640ml",
           "imagem": "/images/produtos/potes-vidro-borossilicato-despensa.png",
           "selo": "Mais barato",
-          "precoMin": 55,
-          "precoMax": 65,
-          "nota": 4.8,
-          "avaliacoes": 60,
           "pros": [
-            "Ótimo custo-benefício, o mais elogiado nas avaliações",
             "Vai ao freezer e ao forno, resistente a temperatura",
             "Vedação sem vazamento, com trava firme"
           ],
@@ -71,17 +60,13 @@
       "produtos": [
         {
           "id": "AMZ-PIA-01",
+          "nivel": 3,
           "nome": "Sevenblue Organizador 2 Andares com Gavetas Deslizantes",
           "imagem": "/images/produtos/organizador-2-andares-pia.png",
-          "selo": "Mais avaliado",
-          "precoMin": 210,
-          "precoMax": 230,
-          "nota": 4.5,
-          "avaliacoes": 4176,
-          "avaliacoesObs": "internacionais",
+          "selo": "2 andares",
           "pros": [
             "Design de 2 andares com gaveta deslizante aproveita bem o espaço vertical embaixo da pia",
-            "Estrutura resistente, aguenta peso sem entortar, segundo avaliações",
+            "Estrutura firme pra aguentar peso",
             "Uso versátil: serve pra cozinha, banheiro e lavanderia"
           ],
           "contra": "É produto importado (Amazon Global): garrafa muito grande pode não caber direito na gaveta, e o prazo de devolução é de 7 dias, menor que o padrão de 30 dias da Amazon.",
@@ -90,37 +75,31 @@
         },
         {
           "id": "AMZ-PIA-02",
+          "nivel": 2,
           "nome": "Tramontina Plurale Organizador de Pia",
           "imagem": "/images/produtos/organizador-tramontina-pia.png",
           "selo": "Mais elegante",
-          "precoMin": 74,
-          "precoMax": 90,
-          "nota": 4.8,
-          "avaliacoes": 398,
           "pros": [
             "Marca Tramontina, referência de confiança em utilidades domésticas",
-            "Visual bonito e moderno, elogiado por quase toda avaliação",
+            "Visual bonito e moderno",
             "Multifuncional: escorredor e dispenser de detergente juntos"
           ],
-          "contra": "A bandeja de recolher água é difícil de remover pra limpar, segundo avaliação real, e o acabamento poderia ser melhor pro preço, na opinião de quem comprou.",
+          "contra": "A bandeja de recolher água pode ser difícil de tirar pra limpar, e vale conferir o acabamento quando chegar.",
           "paraQuem": "Pra quem prioriza marca confiável e visual bonito perto da pia",
           "linkAmazon": "https://www.amazon.com.br/dp/B0DGRBZMZV?tag=dicasinteli05-20"
         },
         {
           "id": "AMZ-PIA-03",
+          "nivel": 1,
           "nome": "OU Organizador de Pia Duplo",
           "imagem": "/images/produtos/organizador-duplo-pia.png",
           "selo": "Mais barato",
-          "precoMin": 20,
-          "precoMax": 25,
-          "nota": 4.8,
-          "avaliacoes": 146,
           "pros": [
             "Design simples, fácil de limpar",
             "Espaçoso o suficiente pra detergente e desengordurante sem ser grande demais",
-            "Marca OU, resistente segundo avaliações"
+            "Marca OU"
           ],
-          "contra": "Não vem com furinhos de escoamento de água: a água da esponja molhada fica empoçada em vez de escorrer, segundo mais de uma avaliação.",
+          "contra": "Confira o escoamento: a água da esponja molhada pode ficar empoçada em vez de escorrer.",
           "paraQuem": "Pra quem só precisa organizar detergente e esponja perto da pia, sem gastar muito",
           "linkAmazon": "https://www.amazon.com.br/dp/B07KRKG67G?tag=dicasinteli05-20"
         }
@@ -134,55 +113,45 @@
       "produtos": [
         {
           "id": "AMZ-GEL-01",
+          "nivel": 2,
           "nome": "OU Organizador de Geladeira Cesto Triplo 5L",
           "imagem": "/images/produtos/cesto-triplo-geladeira.png",
-          "selo": "Mais avaliado",
-          "precoMin": 50,
-          "precoMax": 56,
-          "nota": 4.6,
-          "avaliacoes": 6094,
+          "selo": "Para geladeira",
           "pros": [
             "Transparente e com tampa que fecha bem, mantém frutas e verduras frescas por mais tempo",
             "Altura resolve o problema de guardar alface e folhas sem amassar",
-            "Marca OU é referência em organização de geladeira no Brasil, com mais de 6 mil avaliações"
+            "Marca OU, bastante conhecida em organização de geladeira no Brasil"
           ],
-          "contra": "É plástico rígido: segundo compradores, quebra se cair. Não é hermético, só uma tampa de encaixe.",
+          "contra": "É plástico rígido e pode quebrar se cair. Não é hermético, só uma tampa de encaixe.",
           "paraQuem": "Pra quem quer parar de perder fruta e verdura no fundo da geladeira",
           "linkAmazon": "https://www.amazon.com.br/dp/B0CKLSLWHQ?tag=dicasinteli05-20"
         },
         {
           "id": "AMZ-GEL-02",
+          "nivel": 1,
           "nome": "OU OF450NT Organizador com Escorredor Interno 2,2L",
           "imagem": "/images/produtos/organizador-escorredor-geladeira.png",
           "selo": "Mais barato",
-          "precoMin": 22,
-          "precoMax": 30,
-          "nota": 4.6,
-          "avaliacoes": 1133,
           "pros": [
             "Escorredor interno separa água, mantém verdura fresca por mais tempo",
             "Compacto (2,2L), ideal pra quem quer só uma unidade pra testar",
-            "Marca OU, embalagem cuidadosa segundo avaliações"
+            "Marca OU"
           ],
-          "contra": "O plástico externo é frágil, segundo avaliação real. Trate com cuidado ao lavar e guardar.",
+          "contra": "O plástico externo pode ser frágil. Trate com cuidado ao lavar e guardar.",
           "paraQuem": "Pra quem quer testar organização de geladeira gastando pouco",
           "linkAmazon": "https://www.amazon.com.br/dp/B09JYYJ6Q3?tag=dicasinteli05-20"
         },
         {
           "id": "AMZ-GEL-03",
+          "nivel": 2,
           "nome": "House Organizer Kit 4 Organizadores 2,2L",
           "imagem": "/images/produtos/kit-4-organizadores-geladeira.png",
           "selo": "Kit completo",
-          "precoMin": 90,
-          "precoMax": 100,
-          "nota": 4.6,
-          "avaliacoes": 2117,
           "pros": [
             "Kit com 4 organizadores de uma vez, resolve várias gavetas da geladeira juntas",
-            "Boa qualidade percebida, chega bem embalado",
-            "Nota 4,6 com mais de 2 mil avaliações"
+            "Boa qualidade percebida, chega bem embalado"
           ],
-          "contra": "Alguns compradores relatam que os potes são menores do que esperavam pelas fotos. Atende a necessidade, mas vale calibrar a expectativa de tamanho.",
+          "contra": "Os potes podem ser menores do que parecem nas fotos. Atendem a necessidade, mas confira as medidas.",
           "paraQuem": "Pra quem quer resolver várias gavetas da geladeira de uma vez só",
           "linkAmazon": "https://www.amazon.com.br/dp/B0BLZR6JFJ?tag=dicasinteli05-20"
         }
@@ -196,53 +165,42 @@
       "produtos": [
         {
           "id": "AMZ-PAN-01",
+          "nivel": 1,
           "nome": "Arthi Suporte Organizador de Tampas Cromado 6 Divisórias",
           "imagem": "/images/produtos/suporte-tampas-cromado.png",
-          "selo": "Mais vendido",
-          "precoMin": 32,
-          "precoMax": 42,
-          "nota": 4.8,
-          "avaliacoes": 2623,
+          "selo": "Para tampas",
           "pros": [
             "Organiza tampas e evita amontoado, deixando fácil achar a tampa certa",
-            "Material cromado resistente, aprovado até por quem comprou mais de uma unidade",
-            "Nota 4,8 com mais de 2,6 mil avaliações, selo Mais Vendido da própria Amazon"
+            "Material cromado resistente, aprovado até por quem comprou mais de uma unidade"
           ],
-          "contra": "Segundo avaliação real, encaixa mal tampas de vidro: funciona melhor com tampas de plástico/alumínio e frigideiras.",
+          "contra": "Tende a encaixar mal tampas de vidro: funciona melhor com tampas de plástico ou alumínio e frigideiras.",
           "paraQuem": "Pra quem tem mais tampa solta do que tampa de vidro no armário",
           "linkAmazon": "https://www.amazon.com.br/dp/B07FW37FJV?tag=dicasinteli05-20"
         },
         {
           "id": "AMZ-PAN-02",
+          "nivel": 1,
           "nome": "Arthi Organizador para Refratários",
           "imagem": "/images/produtos/organizador-refratarios.png",
-          "selo": "Nº 1 mais avaliado",
-          "precoMin": 27,
-          "precoMax": 30,
-          "nota": 4.8,
-          "avaliacoes": 1900,
+          "selo": "Para refratários",
           "pros": [
             "Prático pra guardar refratários, travessas e tampas grandes que não cabem no escorredor comum",
-            "Deixa o armário organizado, segundo a maioria das avaliações",
+            "Deixa o armário organizado",
             "Preço bem baixo pro que resolve"
           ],
-          "contra": "Alguns compradores usam mais como escorredor de travessas grandes do que organizador fixo. Funciona bem pros dois usos, mas não é feito só pra um deles.",
+          "contra": "Também serve como escorredor de travessas grandes. Funciona pros dois usos, mas não é feito só pra um deles.",
           "paraQuem": "Pra quem tem travessa e tampa grande que não cabe em lugar nenhum",
           "linkAmazon": "https://www.amazon.com.br/dp/B07FWNVH4T?tag=dicasinteli05-20"
         },
         {
           "id": "AMZ-PAN-03",
+          "nivel": 2,
           "nome": "Future Organizador Prateleira Aramada 44cm",
           "imagem": "/images/produtos/prateleira-aramada-armario.png",
-          "selo": "Melhor nota",
-          "precoMin": 75,
-          "precoMax": 85,
-          "nota": 4.9,
-          "avaliacoes": 573,
+          "selo": "Prateleira aramada",
           "pros": [
             "Dobra o espaço vertical do armário, cabe muita louça em cima e embaixo",
-            "Material resistente, não empena mesmo com peso de pratos",
-            "Nota altíssima (4,9) com quase 600 avaliações"
+            "Material resistente, não empena mesmo com peso de pratos"
           ],
           "contra": "É uma prateleira plana elevada: funciona melhor pra pratos e copos do que pra panela em si, que geralmente é grande e pesada demais pra ficar em cima dela.",
           "paraQuem": "Pra quem quer aproveitar melhor o armário como um todo, não só o espaço de panela",
@@ -258,53 +216,42 @@
       "produtos": [
         {
           "id": "AMZ-GAV-01",
+          "nivel": 1,
           "nome": "Arthi Divisor de Gavetas Extensível",
           "imagem": "/images/produtos/divisor-gaveta-extensivel.png",
           "selo": "Melhor custo-benefício",
-          "precoMin": 40,
-          "precoMax": 43,
-          "nota": 4.8,
-          "avaliacoes": 1362,
           "pros": [
             "Se ajusta ao tamanho da gaveta (extensível), serve pra talheres e utensílios grandes como concha e escumadeira",
-            "Material grosso e durável, segundo quem já comprou",
-            "Nota 4,8 com mais de 1,3 mil avaliações"
+            "Material grosso e durável, segundo quem já comprou"
           ],
-          "contra": "Uma avaliação real relatou que a peça chegou com pequenas manchas: vale conferir o produto assim que receber.",
+          "contra": "Confira o produto assim que receber, porque pode chegar com pequenas manchas.",
           "paraQuem": "Pra quem quer parar de abrir a gaveta e ver tudo solto e embolado",
           "linkAmazon": "https://www.amazon.com.br/dp/B09FBQ9R5R?tag=dicasinteli05-20"
         },
         {
           "id": "AMZ-GAV-02",
+          "nivel": 1,
           "nome": "Organizador de Talheres 5 Divisórias",
           "imagem": "/images/produtos/organizador-talheres-5-divisorias.png",
           "selo": "Mais barato",
-          "precoMin": 18,
-          "precoMax": 25,
-          "nota": 4.6,
-          "avaliacoes": 362,
           "pros": [
-            "Material de qualidade, acabamento sem rebarbas, segundo avaliações",
+            "Acabamento sem rebarbas",
             "Encaixa certinho na gaveta, aprovado por quem mediu antes de comprar",
             "Preço bem baixo pra resolver rápido"
           ],
-          "contra": "Não é extensível: tem pouco espaço pra muitos talheres, e é curto demais pra faca grande, segundo avaliação real.",
+          "contra": "Não é extensível: tem pouco espaço pra muitos talheres, e é curto demais pra faca grande.",
           "paraQuem": "Pra quem tem gaveta pequena e poucos talheres pra organizar",
           "linkAmazon": "https://www.amazon.com.br/dp/B0DY826QH4?tag=dicasinteli05-20"
         },
         {
           "id": "AMZ-GAV-03",
+          "nivel": 2,
           "nome": "Porta Talheres Ajustável 8 Divisórias",
           "imagem": "/images/produtos/porta-talheres-8-divisorias.png",
           "selo": "Mais espaçoso",
-          "precoMin": 65,
-          "precoMax": 80,
-          "nota": 4.7,
-          "avaliacoes": 385,
           "pros": [
             "Espaçoso, se ajusta bem ao tamanho da gaveta (extensível)",
-            "Material resistente, acabamento preto fosco elogiado",
-            "Cumpre o prometido, segundo a maioria das avaliações"
+            "Material resistente, acabamento preto fosco elogiado"
           ],
           "contra": "Pelo menos um comprador recebeu com uma trava quebrada (não impede o uso, mas vale conferir ao receber). Meça a gaveta antes de comprar.",
           "paraQuem": "Pra quem tem gaveta grande e quer dividir bem o espaço",
@@ -320,35 +267,29 @@
       "produtos": [
         {
           "id": "AMZ-BAN-01",
+          "nivel": 2,
           "nome": "SONGMICS Kit 4 Prateleiras Organizadoras para Bancada",
           "imagem": "/images/produtos/prateleiras-bancada-songmics.png",
           "selo": "Mais robusto",
-          "precoMin": 120,
-          "precoMax": 130,
-          "nota": 4.5,
-          "avaliacoes": 4423,
           "pros": [
             "Estrutura robusta, aguenta peso melhor que organizador aramado, segundo comprador",
-            "Fácil de montar e bom acabamento, aprovado em avaliações",
-            "Quase 4,5 mil avaliações, marca internacional (SONGMICS) com histórico consistente"
+            "Fácil de montar",
+            "Marca internacional (SONGMICS)"
           ],
-          "contra": "Uma avaliação real apontou que o tamanho ficou um pouco menor do que esperava pelas fotos: confira as medidas exatas antes de comprar.",
+          "contra": "O tamanho pode parecer maior nas fotos: confira as medidas exatas antes de comprar.",
           "paraQuem": "Pra quem quer ganhar altura útil na bancada sem gastar com móvel novo",
           "linkAmazon": "https://www.amazon.com.br/dp/B0CLNLTVQ3?tag=dicasinteli05-20"
         },
         {
           "id": "AMZ-BAN-02",
+          "nivel": 2,
           "nome": "Porta Tempero Giratório Inox 12 Potes",
           "imagem": "/images/produtos/porta-tempero-giratorio-inox.png",
-          "selo": "Melhor nota",
-          "precoMin": 55,
-          "precoMax": 62,
-          "nota": 4.9,
-          "avaliacoes": 158,
+          "selo": "Giratório",
           "pros": [
             "Vem com caneta e adesivo apagável pra escrever e trocar o nome do tempero",
             "Giratório: gira 360° pra achar o pote rápido",
-            "Material bom, cumpre o prometido segundo avaliações"
+            "Material bom"
           ],
           "contra": "Segundo relato real, os potes podem cair e quebrar se o suporte for inclinado antes de estarem cheios e encaixados. Cuidado ao desembalar.",
           "paraQuem": "Pra quem tem muito tempero solto e quer tudo rotulado e à mão",
@@ -356,20 +297,15 @@
         },
         {
           "id": "AMZ-BAN-03",
+          "nivel": 3,
           "nome": "SWOMMOLY Organizador de Temperos com 24 Potes",
           "imagem": "/images/produtos/organizador-temperos-24-potes.png",
-          "selo": "Mais avaliado",
-          "precoMin": 220,
-          "precoMax": 230,
-          "nota": 4.8,
-          "avaliacoes": 5253,
-          "avaliacoesObs": "internacionais",
+          "selo": "Kit completo",
           "pros": [
             "Kit completo com 24 potes, etiquetas pré-impressas e funil pra encher fácil",
-            "Baixo perfil, cabe embaixo de armário superior ou fica na bancada",
-            "Quase 5,3 mil avaliações internacionais, nota 4,8"
+            "Baixo perfil, cabe embaixo de armário superior ou fica na bancada"
           ],
-          "contra": "É produto importado (Amazon Global) e, até a última checagem, sem nenhuma avaliação de comprador brasileiro no anúncio. Considere o prazo de entrega mais longo.",
+          "contra": "É produto importado (Amazon Global). Considere o prazo de entrega mais longo e as condições de troca.",
           "paraQuem": "Pra quem tem muito tempero e quer resolver tudo de uma vez, com etiqueta e organização completa",
           "linkAmazon": "https://www.amazon.com.br/dp/B08CXX442P?tag=dicasinteli05-20"
         }

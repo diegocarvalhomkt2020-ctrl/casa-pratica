@@ -7,22 +7,22 @@ const produtos = dados.zonas.flatMap((zona) => zona.produtos);
 
 const faixas = [
   {
-    id: 'ate-50',
-    titulo: 'Até R$ 50',
+    id: 'entrada',
+    titulo: 'Para gastar menos',
     texto: 'A faixa mais barata: cabides simples, resolve rápido sem gastar muito.',
-    produtos: produtos.filter((p) => p.precoMin < 50),
+    produtos: produtos.filter((p) => p.nivel === 1),
   },
   {
-    id: '50-a-120',
-    titulo: 'De R$ 50 a R$ 120',
+    id: 'meio',
+    titulo: 'Meio-termo',
     texto: 'Faixa intermediária: caixas organizadoras e sapateiras com mais capacidade.',
-    produtos: produtos.filter((p) => p.precoMin >= 50 && p.precoMin < 120),
+    produtos: produtos.filter((p) => p.nivel === 2),
   },
   {
-    id: 'acima-120',
-    titulo: 'Acima de R$ 120',
+    id: 'maior',
+    titulo: 'Para investir mais',
     texto: 'O investimento mais alto da lista: mais capacidade e estrutura.',
-    produtos: produtos.filter((p) => p.precoMin >= 120),
+    produtos: produtos.filter((p) => p.nivel === 3),
   },
 ];
 
@@ -38,32 +38,31 @@ const breadcrumbSchema = {
 ---
 <Layout
   title="Organização de armário por orçamento"
-  description="Cabide, caixa organizadora e sapateira separados por faixa de preço, do mais barato ao mais completo."
+  description="Cabide, caixa organizadora e sapateira separados por quanto você quer gastar, do mais simples ao mais completo."
 >
   <p><a href="/organizacao-armario/">← Organização de armário</a></p>
   <h1>Organização de armário por orçamento</h1>
   <p class="atualizado">Atualizado em setembro de 2026</p>
 
   <p>
-    Os mesmos produtos do guia principal, separados por faixa de preço,
-    pra você decidir por onde começar de acordo com o que tem disponível
-    pra gastar agora.
+    Os mesmos produtos do guia principal, separados por quanto você quer
+    gastar, pra decidir por onde começar. A divisão vem da nossa pesquisa:
+    confira o valor atual no anúncio.
   </p>
 
   <section class="raciocinio">
     <h2>O que muda de verdade entre as faixas</h2>
     <p>
-      Até R$50 você resolve rápido, mas com concessão: o cabide multiuso
-      mais barato tem nota e volume de avaliações bem menores que os
-      outros da lista, e a bolsa organizadora com zíper é de tecido macio,
-      não empilha peso alto sem amassar o que está dentro. Na faixa de R$50
-      a R$120 já entram peças mais robustas, como o cabide de madeira (só
-      que vendido em kit de 10, pode precisar de mais de um) e a caixa
-      opaca de 56 litros (sem visor, precisa etiquetar pra lembrar o que
-      guardou). Acima de R$120 é onde entra a maior capacidade de verdade,
-      mas com ressalvas específicas: o cabide de veludo aguenta só 2,5kg
-      por clipe e não pode ir na secadora, e as sapateiras maiores exigem
-      medir o espaço antes de comprar.
+      No grupo pra gastar menos você resolve rápido, mas com concessão: o
+      cabide multiuso é uma peça única pra acessórios, e a bolsa
+      organizadora com zíper é de tecido macio, não empilha peso alto sem
+      amassar o que está dentro. No meio-termo já entram peças mais
+      robustas, como o cabide de madeira (só que vendido em kit de 10, pode
+      precisar de mais de um) e a caixa opaca de 56 litros (sem visor,
+      precisa etiquetar pra lembrar o que guardou). No grupo pra investir
+      mais é onde entra a maior capacidade, mas com ressalvas específicas: o
+      cabide de veludo aguenta só 2,5kg por clipe e não pode ir na secadora,
+      e as sapateiras maiores exigem medir o espaço antes de comprar.
     </p>
   </section>
 

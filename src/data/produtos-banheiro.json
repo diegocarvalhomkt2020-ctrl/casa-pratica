@@ -9,17 +9,14 @@
       "produtos": [
         {
           "id": "AMZ-BANH-01",
+          "nivel": 1,
+          "top3": 1,
           "nome": "Kit 2 Nichos Prateleiras Suporte Porta Shampoo Box Banheiro Sem Furar Parede (Preto)",
           "imagem": "/images/produtos/nicho-adesivo-preto-shampoo-box.png",
-          "selo": "Mais vendido",
-          "precoMin": 28,
-          "precoMax": 35,
-          "nota": 4.3,
-          "avaliacoes": 1622,
+          "selo": "Sem furar",
           "pros": [
             "Alumínio com pintura resistente à umidade, feito pra não enferrujar no box",
-            "Instala com adesivo forte (sem furar) ou parafuso, se quiser mais segurança",
-            "Mais de 1.600 avaliações reais, nota 4,3, o mais testado da lista"
+            "Instala com adesivo forte (sem furar) ou parafuso, se quiser mais segurança"
           ],
           "contra": "A cola só firma de verdade se a parede for limpa e desengordurada antes de colar. Quem pula esse passo relata descolamento em poucos dias. Um comprador também recebeu a peça em plástico em vez do alumínio anunciado.",
           "paraQuem": "Pra quem quer resolver rápido sem furar, e topa preparar bem a parede antes de colar",
@@ -27,17 +24,15 @@
         },
         {
           "id": "AMZ-BANH-02",
+          "nivel": 1,
+          "top3": 2,
           "nome": "Kit 3 Suportes Porta Shampoo Organizador Prateleira de Canto Banheiro com Adesivo Sem Furar",
           "imagem": "/images/produtos/prateleira-canto-adesiva-banheiro.png",
           "selo": "Formato de canto",
-          "precoMin": 27,
-          "precoMax": 32,
-          "nota": 4.2,
-          "avaliacoes": 217,
           "pros": [
             "Formato de canto aproveita o espaço que uma prateleira reta não alcança",
             "Kit com 3 peças (2 de canto + 1 reta) por um dos menores preços da lista",
-            "Adesivo funciona bem quando a parede é limpa antes de colar, segundo maioria das avaliações"
+            "Adesivo tende a funcionar melhor quando a parede é limpa antes de colar"
           ],
           "contra": "A cola vem fraca em parte dos relatos, quem guarda item mais pesado reforça com fita dupla face, e as medidas reais chegam um pouco menores do que a foto sugere, então vale medir o canto antes de comprar.",
           "paraQuem": "Pra quem tem um canto vazio no box e quer aproveitar sem furar",
@@ -45,53 +40,45 @@
         },
         {
           "id": "AMZ-BANH-03",
+          "nivel": 2,
+          "top3": 3,
           "nome": "Kit 2 Prateleiras Nicho para Box de Banheiro com Adesivo Sem Furar a Parede (Preto)",
           "imagem": "/images/produtos/nicho-parafuso-preto-box-banheiro.png",
           "selo": "Fixação reforçada",
-          "precoMin": 54,
-          "precoMax": 65,
-          "nota": 4.1,
-          "avaliacoes": 121,
           "pros": [
             "Fixação combinando parafuso e encaixe, mais firme que só adesivo, segundo quem comprou",
-            "Acabamento elogiado como \"elegante\" em boa parte das avaliações",
+            "Acabamento com visual elegante",
             "Aguenta bastante peso sem ficar frágil, mesmo cheio de produto"
           ],
-          "contra": "O encaixe com parafuso é apontado como frágil por parte dos compradores, que reforçam com fita ou solda extra. O produto também não vem com instrução de montagem, o que já levou pelo menos um comprador a devolver.",
+          "contra": "O encaixe com parafuso pode ser frágil, talvez precise de reforço com fita. O produto também pode não vir com instrução de montagem.",
           "paraQuem": "Pra quem prefere fixação mais firme que adesivo puro e não se importa em montar sem manual",
           "linkAmazon": "https://www.amazon.com.br/dp/B0F2SKSCKC?tag=dicasinteli05-20"
         },
         {
           "id": "AMZ-BANH-04",
+          "nivel": 1,
           "nome": "Hytalux Kit 2 Prateleiras Suporte Porta Shampoo Sabonete Banheiro Box Sem Furar Parede",
           "imagem": "/images/produtos/hytalux-prateleira-moderna-banheiro.png",
           "selo": "Estilo moderno",
-          "precoMin": 30,
-          "precoMax": 36,
-          "nota": 3.9,
-          "avaliacoes": 21,
           "pros": [
-            "Design moderno bem avaliado por quem teve boa experiência de montagem",
+            "Design moderno",
             "Instalação sem furar quando os encaixes alinham certo",
             "Suporta vários produtos ao mesmo tempo, segundo review positivo"
           ],
-          "contra": "É o modelo com mais reclamação de montagem da lista: parte dos compradores relata parafuso que não encaixa e instrução mal impressa, chegando a \"impossível montar\" em mais de um review. É o produto que mais varia entre \"ótimo\" e \"não comprem\" nas avaliações.",
+          "contra": "A montagem pede atenção: confira se todos os parafusos encaixam e se as instruções vieram legíveis antes de começar.",
           "paraQuem": "Pra quem gosta do design e topa lidar com uma montagem mais trabalhosa",
           "linkAmazon": "https://www.amazon.com.br/dp/B0GY5RZWDW?tag=dicasinteli05-20"
         },
         {
           "id": "AMZ-BANH-05",
+          "nivel": 3,
           "nome": "Nicho Porcelanato Banheiro Porta Shampoo Prateleira Organizador Lavabo Box (Branco)",
           "imagem": "/images/produtos/nicho-porcelanato-branco-banheiro.png",
           "selo": "Mais premium",
-          "precoMin": 130,
-          "precoMax": 150,
-          "nota": 4.2,
-          "avaliacoes": 23,
           "pros": [
             "Acabamento em porcelanato: visual de nicho embutido, mais sofisticado que os adesivos",
             "Cola de instalação elogiada como forte por quem comprou",
-            "Alta durabilidade quando bem instalado, segundo a maioria das avaliações"
+            "Tende a durar bem quando instalado corretamente"
           ],
           "contra": "É o mais caro da lista e tem controle de qualidade inconsistente segundo reviews: pelo menos um comprador recebeu a peça manchada de cola e com as bordas abertas. Vale conferir o produto assim que chegar, antes de instalar de vez.",
           "paraQuem": "Pra quem quer visual de nicho embutido e permanente, e topa pagar mais por isso",

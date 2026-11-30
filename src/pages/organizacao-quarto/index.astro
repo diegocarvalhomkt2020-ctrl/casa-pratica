@@ -25,7 +25,7 @@ const faq = [
   },
   {
     pergunta: "Colmeia de tecido ou de plástico: qual escolher?",
-    resposta: "A de tecido (Ordene) é macia e serve bem pra roupa íntima, mas uma avaliação relata que as divisões amassam com o tempo. O kit de plástico transparente (Organizaplus) deixa ver o que tem em cada espaço, mas precisa de gaveta com pelo menos 10 cm de altura livre.",
+    resposta: "A de tecido (Ordene) é macia e serve bem pra roupa íntima, mas as divisões podem amassar com o tempo. O kit de plástico transparente (Organizaplus) deixa ver o que tem em cada espaço, mas precisa de gaveta com pelo menos 10 cm de altura livre.",
   },
   {
     pergunta: "Cabideiro de chão aguenta roupa pesada?",
@@ -45,15 +45,15 @@ const faqSchema = {
 ---
 <Layout
   title="Organizar quarto: colmeia, mesa, cabideiro"
-  description="Colmeia de gaveta, mesa de cabeceira e cabideiro pesquisados na Amazon, com preço, nota e o ponto fraco de cada um, pra organizar o quarto sem chute."
+  description="Colmeia de gaveta, mesa de cabeceira e cabideiro pesquisados na Amazon, com o ponto fraco de cada um, pra organizar o quarto sem chute."
 >
   <p><a href="/">← Início</a></p>
   <h1>Organização de quarto: gaveta, cabeceira e cabideiro</h1>
   <p class="atualizado">Atualizado em setembro de 2026</p>
 
   <p class="atualizado">
-    Todos os produtos abaixo foram pesquisados na Amazon, com preço, nota e
-    avaliações reais.
+    Todos os produtos abaixo foram pesquisados na Amazon. Preço e
+    disponibilidade você confere no anúncio.
   </p>
 
   <p>
@@ -79,7 +79,6 @@ const faqSchema = {
           <tr>
             <th scope="col">Produto</th>
             <th scope="col">Zona</th>
-            <th scope="col">Preço</th>
             <th scope="col">Selo</th>
             <th scope="col"><span class="sr-only">Link</span></th>
           </tr>
@@ -89,7 +88,6 @@ const faqSchema = {
             <tr>
               <td data-label="Produto">{produto.nome}</td>
               <td data-label="Zona">{produto.zonaNome}</td>
-              <td data-label="Preço">{produto.precoMin === produto.precoMax ? `R$ ${produto.precoMin}` : `R$ ${produto.precoMin} a R$ ${produto.precoMax}`}</td>
               <td data-label="Selo">{produto.selo || "—"}</td>
               <td data-label="">
                 <a class="botao-tabela" href={produto.linkAmazon} rel="sponsored nofollow">Ver preço</a>
@@ -104,16 +102,14 @@ const faqSchema = {
   <section class="honestidade">
     <h2>Onde vale gastar mais, onde não faz diferença</h2>
     <p>
-      Na gaveta, a diferença entre a colmeia Ordene (R$26) e o kit
-      Organizaplus (~R$79 a R$83) é sobre quantidade e material, não
-      sobre qualidade: a Ordene é uma peça de tecido só pra roupa
-      íntima, e o kit tem 12 peças de plástico e cobre a gaveta toda. Na
-      cabeceira, a Leomonio (R$330) custa mais que o dobro da Artely
-      (~R$116 a R$141), e o que se paga é capacidade: 13,6 kg contra 4
-      kg. Se você só apoia carregador e óculos, a mais barata resolve.
-      No cabideiro, o SONGMICS (~R$288 a R$360) custa mais de 5 vezes o
-      mancebo Kontuz (~R$47 a R$55) e só compensa se você tem muita
-      roupa pra deixar à vista.
+      Na gaveta, a diferença entre a colmeia Ordene e o kit Organizaplus é
+      sobre quantidade e material, não sobre qualidade: a Ordene é uma peça
+      de tecido só pra roupa íntima, e o kit tem 12 peças de plástico e
+      cobre a gaveta toda. Na cabeceira, o que você leva a mais com a
+      Leomonio é capacidade: 13,6 kg contra 4 kg da Artely. Se você só apoia
+      carregador e óculos, a mais simples resolve. No cabideiro, o SONGMICS
+      só compensa sobre o mancebo Kontuz se você tem muita roupa pra deixar
+      à vista.
     </p>
   </section>
 
@@ -187,11 +183,10 @@ const faqSchema = {
       overflow-wrap: break-word;
     }
     th { color: var(--cor-texto-suave); font-weight: 600; font-size: 0.75rem; text-transform: uppercase; }
-    th:nth-child(1), td:nth-child(1) { width: 34%; }
-    th:nth-child(2), td:nth-child(2) { width: 18%; }
-    th:nth-child(3), td:nth-child(3) { width: 18%; }
-    th:nth-child(4), td:nth-child(4) { width: 16%; }
-    th:nth-child(5), td:nth-child(5) { width: 14%; }
+    th:nth-child(1), td:nth-child(1) { width: 40%; }
+    th:nth-child(2), td:nth-child(2) { width: 20%; }
+    th:nth-child(3), td:nth-child(3) { width: 20%; }
+    th:nth-child(4), td:nth-child(4) { width: 20%; }
     .botao-tabela {
       display: inline-block;
       background: var(--cor-acento);
@@ -238,7 +233,6 @@ const faqSchema = {
         white-space: normal;
         width: auto !important;
       }
-      td[data-label="Preço"] { white-space: nowrap; }
       td[data-label]:not([data-label=""])::before {
         content: attr(data-label);
         display: block;

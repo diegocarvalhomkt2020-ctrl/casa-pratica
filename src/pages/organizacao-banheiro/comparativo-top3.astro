@@ -3,7 +3,7 @@ import Layout from '../../layouts/Layout.astro';
 import dados from '../../data/produtos-banheiro.json';
 
 const zona = dados.zonas[0];
-const top3 = [...zona.produtos].sort((a, b) => b.avaliacoes - a.avaliacoes).slice(0, 3);
+const top3 = [...zona.produtos].filter((p) => p.top3).sort((a, b) => a.top3 - b.top3);
 
 const breadcrumbSchema = {
   "@context": "https://schema.org",
@@ -17,15 +17,15 @@ const breadcrumbSchema = {
 ---
 <Layout
   title="Comparativo Top 3 de banheiro"
-  description="Os 3 produtos mais avaliados pra organização de box de banheiro, lado a lado, com preço, nota e o ponto fraco de cada um, pra comparar antes de decidir."
+  description="Três produtos pra organização de box de banheiro lado a lado, com o ponto forte e o ponto fraco de cada um, pra comparar antes de decidir."
 >
   <p><a href="/organizacao-banheiro/">← Organização de banheiro</a></p>
   <h1>Comparativo Top 3: nicho e prateleira de banheiro</h1>
   <p class="atualizado">Atualizado em agosto de 2026</p>
 
   <p>
-    Os 3 produtos mais avaliados da lista, lado a lado: preço, nota,
-    principal ponto forte e o ponto fraco que mais pesa na decisão.
+    Três produtos da lista lado a lado: principal ponto forte e o ponto
+    fraco que mais pesa na decisão.
   </p>
 
   <div class="tabela-wrap">
@@ -40,14 +40,6 @@ const breadcrumbSchema = {
         <tr>
           <th scope="row">Produto</th>
           {top3.map((p) => <td data-label="Produto"><strong>{p.nome}</strong></td>)}
-        </tr>
-        <tr>
-          <th scope="row">Preço</th>
-          {top3.map((p) => <td data-label="Preço">{p.precoMin === p.precoMax ? `R$ ${p.precoMin}` : `R$ ${p.precoMin} a R$ ${p.precoMax}`}</td>)}
-        </tr>
-        <tr>
-          <th scope="row">Nota</th>
-          {top3.map((p) => <td data-label="Nota">★ {p.nota} ({p.avaliacoes} avaliações)</td>)}
         </tr>
         <tr>
           <th scope="row">Maior ponto forte</th>
@@ -74,15 +66,13 @@ const breadcrumbSchema = {
   <section class="raciocinio">
     <h2>Qual dos 3 vence pra qual perfil</h2>
     <p>
-      O Kit 2 Nichos é disparado o mais avaliado e o mais barato dos três,
-      mas depende de parede limpa e desengordurada antes de colar, pule
-      esse passo e ele descola em poucos dias. O Kit 3 Suportes de canto
-      é feito especificamente pro formato de canto do box, mas a cola vem
-      mais fraca em parte dos relatos, vale reforçar item mais pesado com
-      fita dupla face. Já o Kit 2 Prateleiras com fixação por parafuso
-      promete mais firmeza e custa mais, só que várias avaliações apontam
-      o encaixe como frágil e o produto não vem com instrução de
-      montagem.
+      O Kit 2 Nichos é o mais simples dos três, mas depende de parede limpa
+      e desengordurada antes de colar: pulando esse passo, pode descolar em
+      poucos dias. O Kit 3 Suportes de canto é feito especificamente pro
+      formato de canto do box, mas a cola pode ser fraca, vale reforçar item
+      mais pesado com fita dupla face. Já o Kit 2 Prateleiras com fixação
+      por parafuso promete mais firmeza, só que o encaixe pede cuidado e
+      vale conferir se vem instrução de montagem.
     </p>
   </section>
 
