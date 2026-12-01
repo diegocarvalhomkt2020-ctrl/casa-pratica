@@ -55,7 +55,7 @@
             "Alumínio, mais resistente que opções de plástico"
           ],
           "contra": "É um suporte simples, sem os 10 níveis de regulagem fina do modelo ELG desta lista. Os ajustes de altura são mais limitados.",
-          "paraQuem": "Pra quem quer um suporte simples, gastando pouco",
+          "paraQuem": "Pra quem quer um suporte simples",
           "linkAmazon": "https://www.amazon.com.br/dp/B086CB6BXW?tag=dicasinteli05-20"
         },
         {
@@ -98,17 +98,17 @@
         {
           "id": "AMZ-HOME-06",
           "nivel": 3,
-          "nome": "Tobeape Luminária LED com Controle Remoto, Luz Dupla",
-          "imagem": "/images/produtos/tobeape-luminaria-led-controle-remoto-luz-dupla.png",
-          "selo": "Mais completa",
+          "nome": "Airwit Luminária de Mesa LED 12W com Temporizador",
+          "imagem": "/images/produtos/airwit-luminaria-led-dupla-temporizador.png",
+          "selo": "Com temporizador",
           "pros": [
-            "Tem controle remoto e timer",
-            "5 cores de luz e dimerização, útil pra quem faz videochamada",
-            "Prende na mesa com garra, libera espaço de bancada"
+            "12 W e 580 lúmens segundo o anúncio, com 5 temperaturas de cor e brilho ajustável",
+            "Modo leitura e desligamento automático no temporizador",
+            "Vem com adaptador bivolt e cabo USB de 1,2 m"
           ],
-          "contra": "Prende na mesa por garra, então o tampo precisa permitir a fixação. Controle remoto e timer só valem se você for usar.",
-          "paraQuem": "Pra quem quer mais recursos (controle remoto, timer, cores) e não se importa em pagar mais",
-          "linkAmazon": "https://www.amazon.com.br/dp/B0GTY96GYX?tag=dicasinteli05-20"
+          "contra": "Fica apoiada em base própria, sem braçadeira, então ocupa espaço na mesa. O temporizador informado é só o de 45 minutos.",
+          "paraQuem": "Pra quem quer mais ajustes de luz e tem espaço pra base na mesa",
+          "linkAmazon": "https://www.amazon.com.br/dp/B0HPKF9DCS?tag=dicasinteli05-20"
         }
       ]
     }

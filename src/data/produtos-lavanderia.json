@@ -5,7 +5,7 @@
       "id": "cesto-roupa",
       "nome": "Cesto de roupa suja",
       "tempoEstimado": "10 a 15 min",
-      "descricao": "Roupa suja espalhada pelo chão do quarto ou banheiro é o primeiro sinal de que falta um cesto no lugar certo. Resolver essa zona é rápido e barato.",
+      "descricao": "Roupa suja espalhada pelo chão do quarto ou banheiro é o primeiro sinal de que falta um cesto no lugar certo. Resolver essa zona é rápido.",
       "produtos": [
         {
           "id": "AMZ-LAV-01",
@@ -30,11 +30,10 @@
           "imagem": "/images/produtos/cesto-organizador-multiuso-12l-flow.png",
           "selo": "12 litros",
           "pros": [
-            "Disponível em 7 tamanhos, ajusta pro espaço certo",
-            "Mais barato que a opção em bambu"
+            "Disponível em 7 tamanhos, ajusta pro espaço certo"
           ],
           "contra": "Sem tampa: a roupa suja fica visível, diferente do modelo em bambu desta lista.",
-          "paraQuem": "Pra quem quer economizar e não se importa com o cesto aberto",
+          "paraQuem": "Pra quem quer um cesto de 12 litros e não se importa com ele aberto",
           "linkAmazon": "https://www.amazon.com.br/dp/B0CZTVCHCH?tag=dicasinteli05-20"
         }
       ]
@@ -107,7 +106,7 @@
             "3 andares, cabe detergente, amaciante, sabão em pó e mais numa peça só",
             "Com rodízios, fácil de mover pra limpar atrás"
           ],
-          "contra": "É de plástico, não é o material mais durável a longo prazo comparado a estruturas de metal, mesmo sendo mais barato e leve.",
+          "contra": "É de plástico, não é o material mais durável a longo prazo comparado a estruturas de metal, embora seja leve.",
           "paraQuem": "Pra quem tem bastante produto de limpeza e quer organizar tudo numa estrutura só",
           "linkAmazon": "https://www.amazon.com.br/dp/B0BFJSWDQY?tag=dicasinteli05-20"
         }

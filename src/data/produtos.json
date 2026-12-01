@@ -10,16 +10,16 @@
         {
           "id": "AMZ-DESP-01",
           "nivel": 2,
-          "nome": "Kit 10 Potes de Vidro Herméticos 640ml com 4 Travas",
-          "imagem": "/images/produtos/potes-vidro-hermeticos-despensa.png",
-          "selo": "Vidro refratário",
+          "nome": "GATAO Kit 10 Potes de Vidro 640ml com Tampa e 4 Travas",
+          "imagem": "/images/produtos/potes-vidro-4-travas-azul-despensa.png",
+          "selo": "Vidro com 4 travas",
           "pros": [
-            "Vidro refratário: vai do freezer direto pro forno e micro-ondas, sem trocar de recipiente",
-            "Vedação com 4 travas contra vazamento"
+            "10 potes de 640 ml, com 4 travas e anel de silicone na tampa",
+            "Segundo o anúncio, o vidro vai ao freezer, ao micro-ondas e ao forno (no forno, sem a tampa)"
           ],
-          "contra": "É de vidro, então pesa mais que um kit de plástico e quebra se cair. Não vem com etiquetas pra identificar o conteúdo.",
-          "paraQuem": "Pra quem quer durabilidade e não se importa com o peso extra do vidro",
-          "linkAmazon": "https://www.amazon.com.br/dp/B0GSH6DCCJ?tag=dicasinteli05-20"
+          "contra": "É vidro, então pesa mais e quebra se cair. Para o micro-ondas é preciso soltar as travas, a tampa não vai ao forno, e a ficha fala em lavagem à mão e também em lava-louças: na dúvida, lave à mão.",
+          "paraQuem": "Pra quem quer um pote de tamanho único que serve pra despensa e marmita",
+          "linkAmazon": "https://www.amazon.com.br/dp/B0H51V6GGM?tag=dicasinteli05-20"
         },
         {
           "id": "AMZ-DESP-02",
@@ -39,16 +39,16 @@
         {
           "id": "AMZ-DESP-03",
           "nivel": 2,
-          "nome": "Kit 6 Potes de Vidro Borossilicato 640ml",
-          "imagem": "/images/produtos/potes-vidro-borossilicato-despensa.png",
-          "selo": "Mais barato",
+          "nome": "Oikos Kit 10 Potes de Vidro Redondos com Tampa de Bambu",
+          "imagem": "/images/produtos/potes-vidro-tampa-bambu-despensa.png",
+          "selo": "Tampa de bambu",
           "pros": [
-            "Vai ao freezer e ao forno, resistente a temperatura",
-            "Vedação sem vazamento, com trava firme"
+            "Tamanhos variados: 4 de 200 ml, 2 de 400 ml, 2 de 600 ml e 2 de 2 litros",
+            "Vidro borossilicato com tampa de bambu vedada, pensado pra grãos, massas e temperos"
           ],
-          "contra": "Só vem em 1 tamanho (640ml) e apenas 6 unidades: os outros kits da lista trazem mais peças e tamanhos variados.",
-          "paraQuem": "Pra quem só precisa de um tamanho de pote e quer o menor investimento em vidro",
-          "linkAmazon": "https://www.amazon.com.br/dp/B0H8W6FLR2?tag=dicasinteli05-20"
+          "contra": "O anúncio se contradiz sobre a lava-louças (o texto diz que os potes podem ir, a ficha diz que não): lave à mão pra não errar. Meça a altura da prateleira por causa dos dois potes de 2 litros.",
+          "paraQuem": "Pra quem quer guardar mantimento seco à vista, em tamanhos diferentes",
+          "linkAmazon": "https://www.amazon.com.br/dp/B0GHPMWQVS?tag=dicasinteli05-20"
         }
       ]
     },
@@ -93,14 +93,14 @@
           "nivel": 1,
           "nome": "OU Organizador de Pia Duplo",
           "imagem": "/images/produtos/organizador-duplo-pia.png",
-          "selo": "Mais barato",
+          "selo": "Design simples",
           "pros": [
             "Design simples, fácil de limpar",
             "Espaçoso o suficiente pra detergente e desengordurante sem ser grande demais",
             "Marca OU"
           ],
           "contra": "Confira o escoamento: a água da esponja molhada pode ficar empoçada em vez de escorrer.",
-          "paraQuem": "Pra quem só precisa organizar detergente e esponja perto da pia, sem gastar muito",
+          "paraQuem": "Pra quem só precisa organizar detergente e esponja perto da pia",
           "linkAmazon": "https://www.amazon.com.br/dp/B07KRKG67G?tag=dicasinteli05-20"
         }
       ]
@@ -131,14 +131,14 @@
           "nivel": 1,
           "nome": "OU OF450NT Organizador com Escorredor Interno 2,2L",
           "imagem": "/images/produtos/organizador-escorredor-geladeira.png",
-          "selo": "Mais barato",
+          "selo": "2,2 litros",
           "pros": [
             "Escorredor interno separa água, mantém verdura fresca por mais tempo",
             "Compacto (2,2L), ideal pra quem quer só uma unidade pra testar",
             "Marca OU"
           ],
           "contra": "O plástico externo pode ser frágil. Trate com cuidado ao lavar e guardar.",
-          "paraQuem": "Pra quem quer testar organização de geladeira gastando pouco",
+          "paraQuem": "Pra quem quer testar organização de geladeira",
           "linkAmazon": "https://www.amazon.com.br/dp/B09JYYJ6Q3?tag=dicasinteli05-20"
         },
         {
@@ -185,8 +185,7 @@
           "selo": "Para refratários",
           "pros": [
             "Prático pra guardar refratários, travessas e tampas grandes que não cabem no escorredor comum",
-            "Deixa o armário organizado",
-            "Preço bem baixo pro que resolve"
+            "Deixa o armário organizado"
           ],
           "contra": "Também serve como escorredor de travessas grandes. Funciona pros dois usos, mas não é feito só pra um deles.",
           "paraQuem": "Pra quem tem travessa e tampa grande que não cabe em lugar nenhum",
@@ -219,7 +218,7 @@
           "nivel": 1,
           "nome": "Arthi Divisor de Gavetas Extensível",
           "imagem": "/images/produtos/divisor-gaveta-extensivel.png",
-          "selo": "Melhor custo-benefício",
+          "selo": "Extensível",
           "pros": [
             "Se ajusta ao tamanho da gaveta (extensível), serve pra talheres e utensílios grandes como concha e escumadeira",
             "Material grosso e durável"
@@ -233,11 +232,10 @@
           "nivel": 1,
           "nome": "Organizador de Talheres 5 Divisórias",
           "imagem": "/images/produtos/organizador-talheres-5-divisorias.png",
-          "selo": "Mais barato",
+          "selo": "5 divisórias",
           "pros": [
             "Acabamento sem rebarbas",
-            "Encaixa certinho na gaveta, aprovado por quem mediu antes de comprar",
-            "Preço bem baixo pra resolver rápido"
+            "Encaixa certinho na gaveta, aprovado por quem mediu antes de comprar"
           ],
           "contra": "Não é extensível: tem pouco espaço pra muitos talheres, e é curto demais pra faca grande.",
           "paraQuem": "Pra quem tem gaveta pequena e poucos talheres pra organizar",

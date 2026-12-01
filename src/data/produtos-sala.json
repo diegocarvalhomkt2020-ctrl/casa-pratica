@@ -65,13 +65,13 @@
           "top3": 1,
           "nome": "SONGMICS Sapateira de 3 Níveis, 20 a 24 Pares",
           "imagem": "/images/produtos/songmics-sapateira-3-niveis-20-24-pares.png",
-          "selo": "Mais barata",
+          "selo": "Empilhável",
           "pros": [
             "Empilhável, montagem vertical ou invertida conforme o espaço",
             "Marca consolidada em organização doméstica"
           ],
           "contra": "Tem cerca de 1,17 m de largura, precisa de parede livre, e a capacidade máxima depende de usar a montagem invertida.",
-          "paraQuem": "Pra quem quer gastar pouco numa solução simples",
+          "paraQuem": "Pra quem quer uma solução simples",
           "linkAmazon": "https://www.amazon.com.br/dp/B0BXCFR2XV?tag=dicasinteli05-20"
         }
       ]
@@ -80,19 +80,19 @@
       "id": "organizador-cabos",
       "nome": "Organizador de cabos e TV",
       "tempoEstimado": "10 a 15 min",
-      "descricao": "Fio de TV, videogame e caixa de som embolado atrás do rack é o tipo de bagunça que ninguém vê até precisar mexer. Organizador de cabo resolve rápido e barato.",
+      "descricao": "Fio de TV, videogame e caixa de som embolado atrás do rack é o tipo de bagunça que ninguém vê até precisar mexer. Organizador de cabo resolve rápido.",
       "produtos": [
         {
           "id": "AMZ-SALA-05",
           "nivel": 1,
           "nome": "Sfor Organizador de Fios e Cabos, 19mm x 1,5m",
           "imagem": "/images/produtos/sfor-organizador-fios-cabos-19mm.png",
-          "selo": "Mais barato",
+          "selo": "1,5 metro",
           "pros": [
             "Agrupa vários cabos numa mangueira só, some com o emaranhado atrás do rack"
           ],
           "contra": "É uma peça única de 1,5m. Pra rack grande ou muitos aparelhos, pode ser necessário comprar mais de uma unidade.",
-          "paraQuem": "Pra quem quer resolver o fio da TV/videogame gastando pouco",
+          "paraQuem": "Pra quem quer resolver o fio da TV/videogame",
           "linkAmazon": "https://www.amazon.com.br/dp/B08R58CWKD?tag=dicasinteli05-20"
         },
         {
